@@ -23,7 +23,7 @@ computer** (synced to Studio with Rojo — see the
 1. **File → Open Folder** → pick your game project folder.
 2. If you don't have one yet, make an empty folder called
    `my-first-game` and open that. You'll scaffold it on day 1 of
-   [First game in 7 days](first-game-in-7-days.md).
+   [First game in 3 days](first-game-in-3-days.md).
 
 ## 3. Add the Roblox Luau rules
 
@@ -97,5 +97,5 @@ publishing. Never share your Roblox password or cookie with anyone.
 | Sync conflicts with Studio | Rojo is source of truth; don't edit the same script in both |
 | AI broke something | Undo (Ctrl/Cmd+Z) or revert in Git; ask for smaller steps |
 
-Next: [First game in 7 days](first-game-in-7-days.md) ·
+Next: [First game in 3 days](first-game-in-3-days.md) ·
 [FAQ](faq.md) · [Install Claude Code instead](install-claude-code.md)

@@ -111,7 +111,7 @@ Record source + licence for everything you ship in the vault
 - Roblox Education — https://education.roblox.com
 - Lua 5.1 manual (Luau's ancestor; useful background) — https://www.lua.org/manual/5.1/
 - Roblox on YouTube — https://www.youtube.com/@Roblox
-- This repo's beginner path — [`docs/first-game-in-7-days.md`](docs/first-game-in-7-days.md)
+- This repo's beginner path — [`docs/first-game-in-3-days.md`](docs/first-game-in-3-days.md)
 
 ## Communities
 

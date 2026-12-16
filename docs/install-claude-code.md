@@ -115,5 +115,5 @@ Full official docs: https://create.roblox.com/docs/studio/mcp
 | It edited the wrong file | Undo in Git / Studio history; be more specific next prompt |
 | Sign-in loop | Sign in in browser, then restart `claude` |
 
-Next: [First game in 7 days](first-game-in-7-days.md) ·
+Next: [First game in 3 days](first-game-in-3-days.md) ·
 [FAQ](faq.md)

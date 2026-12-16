@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+scripts/link-report.csv
+build.rbxlx
+sourcemap.json
+*.log

@@ -24,7 +24,7 @@ Cheatsheet: [`../references/luau-cheatsheet.md`](../references/luau-cheatsheet.m
 
 **How long until I'm good?**
 You can publish a tiny game in a week
-([First game in 7 days](first-game-in-7-days.md)). Getting *good*
+([First game in 3 days](first-game-in-3-days.md)). Getting *good*
 takes months of finishing small things. Finishing beats tutorials.
 
 ## AI tools
