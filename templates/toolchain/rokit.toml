@@ -1,10 +1,12 @@
 # Pin every tool so a new machine and CI behave the same.
-# rokit install  ->  installs exactly these versions.
+# Replace each <version> after checking the current release on the tool's
+# GitHub releases page. Do not copy versions from a blog post.
+# Install: rokit install
 
 [tools]
-rojo = "rojo-rbx/rojo@7.5.1"
-wally = "UpliftGames/wally@0.3.2"
-selene = "Kampfkarren/selene@0.27.1"
-stylua = "JohnnyMorganz/StyLua@2.0.2"
-luau-lsp = "JohnnyMorganz/luau-lsp@1.39.0"
-lune = "lune-org/lune@0.8.9"
+rojo = "rojo-rbx/rojo@<version>"
+wally = "UpliftGames/wally@<version>"
+selene = "Kampfkarren/selene@<version>"
+stylua = "JohnnyMorganz/StyLua@<version>"
+luau-lsp = "JohnnyMorganz/luau-lsp@<version>"
+lune = "lune-org/lune@<version>"

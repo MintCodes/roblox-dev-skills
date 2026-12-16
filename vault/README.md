@@ -16,14 +16,26 @@ what it guessed.
 |---|---|
 | `01 Design/` | Game design doc, core loop, pillars |
 | `02 Mechanics/` | One note per mechanic, with the server rule |
-| `03 UI/` | UI reference boards, screen list, palette |
+| `03 UI/` | Screen list, UI reference board, reference image log |
 | `04 Art/` | Asset tracker, licence log, style notes |
-| `05 Systems/` | Data, economy, monetization, security notes |
+| `05 Systems/` | Data model, economy, monetization plan |
 | `06 Playtests/` | Dated playtest notes, what broke, what you cut |
 | `07 Devlog/` | What you did, what you learned, what is next |
 | `08 Marketing/` | Thumbnail tests, clip list, TikTok tracker |
 | `09 Decisions/` | Decisions with a date and a reason |
-| `Templates/` | Note templates used by the Templater or core Templates plugin |
+| `Templates/` | Note templates used by the core Templates plugin |
+
+## Your path
+
+1. Fill in [[Game Design Doc]], one sentence.
+2. Write the first mechanic in [[Mechanic - Core]] and index it.
+3. Collect UI screenshots you like in [[UI Reference Board]], log why in
+   [[Reference Images Log]].
+4. Track every model, sound and image in [[Asset Tracker]], with a licence.
+5. Plan gamepasses in [[Monetization Tracker]], later, game first.
+6. Log each work session in [[Devlog]].
+7. Playtest with friends, write what confused them in [[Playtest Log]].
+8. Film short clips of real gameplay, track them in [[TikTok Tracker]].
 
 ## Plugins that earn their place
 

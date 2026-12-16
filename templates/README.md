@@ -14,6 +14,7 @@ file is the shape that works.
 | `toolchain/wally.toml` | `wally.toml` | Package manifest with the libraries worth starting with |
 | `github/ci.yml` | `.github/workflows/ci.yml` | Build, lint, format and type-check on every push |
 | `vscode/settings.json` | `.vscode/settings.json` | Editor defaults that match the linter |
+| `obsidian-vault/` | your vault | Standalone note templates if you do not want the whole `vault/` |
 
 ## Order to apply
 

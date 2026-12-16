@@ -1,13 +1,19 @@
+# Wally manifest. Add only packages you have read and whose licence you checked.
+# Replace <version> with the current release from the Wally index.
+# Install: wally install
+
 [package]
-name = "you/my-game"
+name = "<your-scope>/<game-name>"
 version = "0.1.0"
 registry = "https://github.com/UpliftGames/wally-index"
 realm = "shared"
 
 [dependencies]
-# Keep the dependency list small. Every package is code you did not read.
-Promise = "evaera/promise@4.0.0"
-Signal = "sleitnick/signal@2.0.1"
-Trove = "sleitnick/trove@1.1.0"
-# ProfileStore: check the Wally index for the current package name and version
-# before adding it. The API changed from ProfileService.
+# Common starting points, kept small on purpose:
+# Signal = "<scope>/signal@<version>"
+# Trove = "<sleitnick>/trove@<version>"
+# Promise = "evaera/promise@<version>"
+
+[server-dependencies]
+# A session-locking profile library belongs here, not in [dependencies].
+# ProfileStore = "<scope>/profilestore@<version>"
