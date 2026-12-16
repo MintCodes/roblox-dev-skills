@@ -1,0 +1,20 @@
+# Wally manifest — add only packages you actually use, pinned to
+# versions you have reviewed. Check each package's licence.
+# Install: wally install   (output goes to Packages/, gitignored)
+
+[package]
+name = "<your-scope>/<game-name>"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+
+[dependencies]
+# Example shape only — replace with real, reviewed packages:
+# Signal = "<scope>/signal@<version>"
+
+[server-dependencies]
+# Server-only packages go here, e.g. a profile/session-locking library:
+# ProfileStore = "<scope>/profilestore@<version>"
+
+[dev-dependencies]
+# Test-only packages go here.
