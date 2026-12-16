@@ -196,6 +196,125 @@ Study live examples where players actually see them:
 
 Charts and Discover change constantly, which is the point: you are studying what is working *now*, on real phones, in the real grid.
 
+### Step-by-step: find the ranking thumbnails in YOUR genre (45 minutes)
+
+"High-CTR thumbnail" is not a label Roblox shows you. Nobody publishes
+their click rate. What you *can* see is which games are **ranking** —
+sitting at the top of Charts and Discover, in front of millions of
+players, week after week. A game cannot hold a top chart spot if
+nobody clicks it, so ranking games' icons and thumbnails are the
+closest honest proxy for "thumbnails that get clicked" that exists.
+Study those. Here is exactly how, in order:
+
+**Step 1 — Open Charts and sort by players.** Go to
+<https://www.roblox.com/charts>. This is the ranked list: games
+ordered by how many people are playing / how popular they are right
+now. The top rows are the most-clicked games on the platform today.
+Don't study them yet — first find *your* shelf.
+
+**Step 2 — Filter to your genre.** Charts and Discover let you browse
+by category/genre (the exact buttons and names change over time —
+look for category filters, genre rows, or "Top" sections per type:
+obby, tycoon, simulator, horror, roleplay, racing, fighting, and so
+on). Pick the genre your game belongs to. If there's no exact filter,
+use search (Step 4) instead. Genre matters because each genre has its
+own visual language: horror thumbnails are dark with one scared face;
+simulator thumbnails are bright with a tiny-vs-giant split; tycoons
+show the finished base and the money. Borrowing horror's look for a
+tycoon confuses players even if the picture is "good."
+
+**Step 3 — Take the top 10 in your genre.** These are your primary
+teachers: the icons/thumbnails that are winning the click *in the
+exact grid your game wants to live in*. For each one, note its rank
+and roughly how many players it has (shown on the tile/page). A game
+ranked #3 in your genre with a huge player count has a thumbnail
+that survived brutal competition. A game ranked #400 tells you much
+less, however pretty it looks.
+
+**Step 4 — Also study your search grid.** Search the 2–3 phrases a
+player would type to find a game like yours (for example the genre
+word plus your twist). Search results are sorted by relevance and
+popularity, and this grid — not the overall charts — is where a new
+game actually gets discovered first. Screenshot the first two rows.
+Your thumbnail must survive *next to these specific neighbours*.
+
+**Step 5 — Open each top game's page and study the full gallery.**
+The tile you see in the grid is usually the game's **icon**; clicking
+through shows the **thumbnail gallery** (the wide 16:9 images) on the
+game page. Study both, separately:
+- The **icon**: one subject? How big? Text or no text? What colour
+  background? Would you recognise it at 60×60?
+- The **first gallery thumbnail**: this is their hook image. What's
+  the one promise? Where's the face? How many words?
+- The **rest of the gallery**: notice the order — usually hook first,
+  then modes/areas/rewards, then "NEW UPDATE" style images. That
+  order is a lesson in itself (see Part 8).
+
+**Step 6 — Check Discover rows, not just Charts.** <https://www.roblox.com/discover>
+shows personalised rows ("Recommended for you", genre rows, trending
+rows). Scroll like a player on a phone if you can — most players are
+on mobile, tiles are small, and that's the real test. Notice which
+thumbnails your eye lands on *before* you read any names. Write
+those down first; your own eye is your first data point.
+
+**Step 7 — Repeat on two different days.** Rankings move. A thumbnail
+on a game that ranks top-10 in its genre on Monday *and* Thursday is
+a pattern. A one-day spike might be an update, an ad, or a streamer.
+Two sessions, same genre, and the repeat winners are your real
+reference set. (This also stops you copying this week's fad.)
+
+**What NOT to use as "proof" of a good thumbnail:**
+- A single viral social-media post about a thumbnail. Views on
+  TikTok/YouTube are not clicks in the Roblox grid.
+- Anyone selling "CTR secrets" or quoting exact percentages. They
+  cannot see other games' CTR either. It's invented.
+- The overall #1 game on the platform, if it's not your genre. Its
+  thumbnail may win on brand recognition alone — players click
+  because they already know it. A new game has no brand; it needs
+  clarity, which is what your genre's top 10 teach.
+
+### Spotting the patterns (what to write down for each ranking game)
+
+For every top-10 game, fill the teardown template below, but pay
+special attention to these six pattern-spotting questions — they are
+where high-click thumbnails repeat themselves:
+
+1. **Faces:** Is there a face? How much of the frame? Which emotion —
+   scared, shocked, screaming, laughing, greedy? Where are the eyes
+   looking (at the viewer, at the monster, at the prize)? In many
+   genres, 8+ of the top 10 have one huge emotional face. Count it.
+2. **Text:** How many words? (Count them — usually 0–4.) Where —
+   top, bottom, corner? What does the text add that the picture
+   doesn't already say? What colours and outline?
+3. **Contrast:** Light subject on dark background, or dark on light?
+   What are the 2–3 main colours? Is there a thick outline or rim
+   light separating subject from background? Would it survive a
+   light-mode *and* dark-mode screen?
+4. **Before/after and arrows:** Simulator/tycoon/upgrade games love
+   a split image (small → giant, poor → rich) often with a big arrow.
+   If your genre's winners use it, players in that genre read it
+   instantly — and your game probably has a real before/after to show.
+5. **One subject vs scene:** How many characters/objects? (Winners
+   usually have one star.) How much of the frame does the star fill?
+6. **The promise in one sentence:** "In this game you ___." If you
+   can write it in 3 seconds for 9 of 10 winners, clarity is the
+   pattern. If your own thumbnail needs a paragraph, that's your fix.
+
+Then tally: make a little table — pattern | how many of top 10 use
+it. Anything used by 6+ of 10 is your genre's visual language. Your
+thumbnail should use those patterns with *your* character, *your*
+map, *your* words. Anything used by 0–1 of 10 is either a brand
+exception or a mistake — don't copy it hoping to stand out; standing
+out comes from a clearer promise and a distinctive colour, not from
+breaking the language players read at a glance.
+
+**Synthetic example of a tally (made-up genre study):** "Horror,
+top 10: huge scared face 9/10 · dark background 10/10 · 2–3 word
+text 7/10 · monster visible 6/10 · before/after 0/10." Recipe that
+falls out: dark background, one huge scared face (your character),
+2–3 words, monster hinted — in your own art. That tally, not any
+single copied image, is the valuable thing you take away.
+
 ### The rules (non-negotiable)
 1. **Private study only.** You may screenshot thumbnails to look at on your own computer or in your own private notes. That is studying, like
   sketching in a museum.
@@ -356,7 +475,84 @@ stands out, keep the character's face and outfit unchanged,
 do not add any new objects, characters, or text.
 ```
  Whether image upload/editing is available on a free tier changes over time — check in the app. If it isn't, generate a background or character
-separately and composite in Photopea, or simply use your edited screenshot from Part 5. That baseline is already good.  ### Text in AI images: the
+separately and composite in Photopea, or simply use your edited screenshot from Part 5. That baseline is already good.
+
+### Prompting FROM a reference board (recreate the style, never the art)
+
+This is how your Part 4 reference board turns into a prompt. You are
+not asking the AI to copy a ranking game's thumbnail — that would be
+stealing their art and would confuse players. You are describing the
+*patterns your tally found*, filled with *your* game's content.
+
+**Method 1 — Pattern-to-prompt (no upload needed, works on any tier).**
+Take your tally and translate each winning pattern into one prompt
+block:
+
+| Pattern from your tally | Prompt words |
+|---|---|
+| Huge scared face, left side | "one blocky character, huge scared face, wide eyes, open mouth, large on the left side of the frame" |
+| Dark background, bright subject | "dark purple background, character brightly lit, strong rim light, high contrast" |
+| 2–3 word text, top corner | "empty space in the top right corner, no text" (add words yourself in an editor) |
+| Before/after split with arrow | "split composition: tiny character on the left, same character giant on the right, big arrow between them" |
+| One subject fills half the frame | "character fills half the frame, simple uncluttered background" |
+
+**Synthetic example prompt built from a tally** (made-up horror game,
+*Basement Lights* — patterns from the synthetic tally above, art
+entirely its own):
+
+```text
+One blocky 3D game character with a huge scared face, wide eyes
+and open mouth, holding a small flashlight, large on the left
+side of the frame, a tall shadowy monster silhouette barely
+visible in a dark doorway behind them on the right, very dark
+blue-purple background, character brightly lit with strong rim
+light, high contrast, bright saturated colours on the character
+only, chunky 3D render, empty space in the top right corner,
+wide 16:9 composition, no text, no words, no letters.
+```
+
+Notice: every phrase came from a pattern (face size, emotion,
+contrast, composition, text space), and every *thing pictured* —
+character, flashlight, doorway monster — must exist in that game.
+If your game has no monster, the prompt has no monster. Patterns
+transfer; content must be yours and true.
+
+**Method 2 — Reference-image upload prompting (if your tier allows
+uploads).** Two safe ways to use uploads, and one banned way:
+
+- ✅ **Upload YOUR OWN screenshot** and ask for enhancement (Example C
+  above): brighter light, cleaner background, bigger subject. This is
+  the best use — the result is still your game.
+- ✅ **Upload your own rough sketch/composition** (even stick figures
+  in Photopea: big circle left = face, box top-right = text space)
+  and prompt: "Turn this rough composition sketch into a finished
+  chunky 3D game thumbnail: [describe your character, action,
+  background]. Keep the same layout: subject large on the left,
+  empty space top right. No text." Layout sketches give you control
+  that words alone can't.
+- ❌ **Never upload a ranking game's thumbnail and ask to "make one
+  like this / same but my character."** That is copying their art and
+  composition so closely players could confuse the games — the exact
+  thing Part 4's rules ban, and AI doesn't make it legal or safe.
+  Study their thumbnail, write the pattern in your own words, prompt
+  from your words.
+
+**Iteration with references:** generate once, then put your result
+*next to* your reference board at stamp size (privately, on your own
+screen). Ask: does mine read as clearly as the winners — same
+clarity, different picture? Fix the one biggest gap (usually subject
+too small, or background too busy) with one prompt change:
+"character much larger, face fills the left half" or "background
+plain and dark, remove all background objects." Two to four rounds
+max, then finish in an editor: your own 2–4 words, thick outline,
+contrast boost, stamp-size test, honesty check.
+
+**Free-tier prompt economy:** because free generations are limited,
+write the full pattern-to-prompt *before* opening the generator,
+decide your text in advance, and ask for "no text" so you never burn
+a generation on misspelled letters. One well-built prompt from a
+real tally beats ten vague ones — `cool thumbnail pls` wastes the
+free tier and teaches you nothing.  ### Text in AI images: the
 honest workflow AI generators are famously bad at spelling. Letters melt, words invent themselves. Handle it like this:  1. **Best: ask for "no text,"
 add text yourself.** Generate the picture with empty space where text will go, then add your 2–4 words in Photopea or Canva free. You control the
 font, size, outline, and spelling. This is what most experienced creators do, and it's free. 2. **If you do ask the AI for text:** keep it to 2–3
