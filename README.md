@@ -249,11 +249,6 @@ New skills and products land in my newsletter first — link in bio.
 MIT licence. PRs welcome; keep examples synthetic and claims honest.
 
 
-## 🖼️ High-CTR thumbnails
-
-Module 07 teaches thumbnail anatomy, reference boards, and prompting
-ChatGPT free image generation properly.
-
 ## 💰 Price it right
 
 ![Price it right](assets/monetization.png)
