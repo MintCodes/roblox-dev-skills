@@ -251,8 +251,6 @@ MIT licence. PRs welcome; keep examples synthetic and claims honest.
 
 ## 🖼️ High-CTR thumbnails
 
-![High CTR thumbnails](assets/thumbnails-ctr.png)
-
 Module 07 teaches thumbnail anatomy, reference boards, and prompting
 ChatGPT free image generation properly.
 
