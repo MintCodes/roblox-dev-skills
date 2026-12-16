@@ -73,6 +73,10 @@ pip install mkdocs-material
 python3 -m http.server -d site   # open http://localhost:8000
 ```
 
+Deploying the site: in the repo, Settings, Pages, set Source to **GitHub
+Actions**. The `pages` workflow builds on every push and deploys after that
+switch is on.
+
 - **Foundations**: the platform model, Luau, Studio and the filesystem,
   project architecture, debugging.
 - **The AI workflow**: the development loop, context engineering, prompt
