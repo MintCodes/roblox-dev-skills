@@ -1,0 +1,55 @@
+---
+description: Roblox Luau conventions for this repository
+globs: ["**/*.lua", "**/*.luau"]
+alwaysApply: true
+---
+
+# Roblox Luau rules
+
+## Layout
+
+- `src/server` runs on the server only. `src/client` runs on the client only.
+- `src/shared` is required by both. It must never touch `game.Players.LocalPlayer`
+  or any server-only service.
+- One module, one job. If a module needs the word "and" in its name, split it.
+
+## Style
+
+- Typed Luau: annotate function parameters and return values.
+- `local` everything. No globals.
+- `task.wait` and `task.spawn`, never `wait` or `spawn`.
+- `:Connect` returns a connection: store it and disconnect it. Prefer `Trove`.
+- Services at the top, one per line, `game:GetService("X")`.
+- No `print` in shipped code. Use a `Logger` module with levels.
+
+## Server authority
+
+- The client may request. The server decides.
+- Every `RemoteEvent` handler validates: type, range, ownership, cooldown.
+- Never trust a position sent by the client without a distance check.
+- Currency and inventory changes happen on the server only.
+
+## Data
+
+- Player data goes through the profile module. No direct `DataStoreService`
+  calls from gameplay code.
+- Save on a timer and on leave. Never save on every change.
+
+## Performance
+
+- No `while true do` without a yield. No per-frame `GetDescendants`.
+- Pool anything created per hit: bullets, damage numbers, UI rows.
+- Anchored everything that does not move. `CanQuery` and `CanTouch` false
+  where unused.
+
+## Naming
+
+- `PascalCase` for modules and types, `camelCase` for locals, `SCREAMING_SNAKE`
+  only for true constants.
+- Remote names describe the action: `RequestPurchase`, not `RemoteEvent1`.
+
+## What not to do
+
+- Do not use deprecated APIs. Check `roblox-docs-retrieval` before adding one.
+- Do not copy code from other games.
+- Do not invent asset ids. Placeholders must be marked with `<your_id>`.

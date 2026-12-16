@@ -1,0 +1,41 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rokit
+        uses: CompeyDev/setup-rokit@v0.1.2
+
+      - name: Install tools
+        run: rokit install
+
+      - name: Install packages
+        run: wally install
+
+      - name: Lint
+        run: selene src
+
+      - name: Format check
+        run: stylua --check src
+
+      - name: Sourcemap
+        run: rojo sourcemap default.project.json -o sourcemap.json
+
+      - name: Type check
+        run: luau-lsp analyze --sourcemap=sourcemap.json src
+
+      - name: Build place
+        run: rojo build default.project.json -o build.rbxlx
+
+      - name: Upload place
+        uses: actions/upload-artifact@v4
+        with:
+          name: place
+          path: build.rbxlx
