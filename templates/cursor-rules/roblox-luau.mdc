@@ -1,55 +1,55 @@
 ---
-description: Roblox Luau conventions for this repository
-globs: ["**/*.lua", "**/*.luau"]
+description: Core Roblox Luau rules — server authority, typing, deprecated APIs
+globs: ["**/*.luau", "**/*.lua"]
 alwaysApply: true
 ---
+# Roblox Luau — core rules
 
-# Roblox Luau rules
+## Authority & security
+- The server decides currency, damage, inventory, purchases, and rewards.
+  Clients send intent only, never amounts or results.
+- Validate every RemoteEvent/RemoteFunction argument on the server:
+  type, range, ownership, distance where relevant, and rate limit.
+- Never trust `LocalPlayer` data, client timestamps, or client physics
+  results for gameplay-critical outcomes.
+- No `loadstring` of untrusted code, no `getfenv`/`setfenv` hacks,
+  no copied "admin script" patterns.
 
-## Layout
+## Never invent
+- Do not invent asset IDs, product/pass IDs, remote names, DataStore
+  names, data fields, or APIs. If it is not in the repo or docs, ask.
+- Do not invent metrics, player counts, or platform policy. Say unknown.
 
-- `src/server` runs on the server only. `src/client` runs on the client only.
-- `src/shared` is required by both. It must never touch `game.Players.LocalPlayer`
-  or any server-only service.
-- One module, one job. If a module needs the word "and" in its name, split it.
+## Luau style
+- New files start with `--!strict`. Type public function signatures.
+- One module per file; file name matches module name.
+- Shared modules must not require server-only or client-only services.
+- Prefer early returns over deep nesting. Name booleans as questions
+  (`isAlive`, `hasKey`).
 
-## Style
+## Deprecated / legacy APIs — do not use
+- `wait()` / `spawn()` / `delay()` → `task.wait()` / `task.spawn()` / `task.delay()`
+- Legacy body movers (`BodyVelocity`, `BodyGyro`, ...) → constraint
+  movers (`LinearVelocity`, `AlignOrientation`, ...)
+- `Humanoid:LoadAnimation` → `Animator:LoadAnimation`
+- `require(assetId)` string/number requires → repo modules or Wally packages
+- Verify any API you are unsure of against current Creator Hub docs.
 
-- Typed Luau: annotate function parameters and return values.
-- `local` everything. No globals.
-- `task.wait` and `task.spawn`, never `wait` or `spawn`.
-- `:Connect` returns a connection: store it and disconnect it. Prefer `Trove`.
-- Services at the top, one per line, `game:GetService("X")`.
-- No `print` in shipped code. Use a `Logger` module with levels.
-
-## Server authority
-
-- The client may request. The server decides.
-- Every `RemoteEvent` handler validates: type, range, ownership, cooldown.
-- Never trust a position sent by the client without a distance check.
-- Currency and inventory changes happen on the server only.
+## Instances & cleanup
+- Create instances, set properties, set `Parent` last.
+- Disconnect connections and destroy instances you create; clear
+  per-player table entries on `PlayerRemoving`.
+- Use `WaitForChild` only where replication timing requires it;
+  handle the nil/timeout case deliberately.
 
 ## Data
+- All persistence goes through the project's profile/data layer.
+  Never write DataStores directly from gameplay code.
+- Flag any schema change for human approval + migration plan.
+- `pcall` DataStore, teleport, and purchase calls; give the player a
+  clear fallback, never silent failure.
 
-- Player data goes through the profile module. No direct `DataStoreService`
-  calls from gameplay code.
-- Save on a timer and on leave. Never save on every change.
-
-## Performance
-
-- No `while true do` without a yield. No per-frame `GetDescendants`.
-- Pool anything created per hit: bullets, damage numbers, UI rows.
-- Anchored everything that does not move. `CanQuery` and `CanTouch` false
-  where unused.
-
-## Naming
-
-- `PascalCase` for modules and types, `camelCase` for locals, `SCREAMING_SNAKE`
-  only for true constants.
-- Remote names describe the action: `RequestPurchase`, not `RemoteEvent1`.
-
-## What not to do
-
-- Do not use deprecated APIs. Check `roblox-docs-retrieval` before adding one.
-- Do not copy code from other games.
-- Do not invent asset ids. Placeholders must be marked with `<your_id>`.
+## Workflow
+- Follow the pattern of the existing module named in the prompt.
+- Report: files changed, how to playtest, risks. Never publish,
+  monetize, or delete data without explicit human approval.
