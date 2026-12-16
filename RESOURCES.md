@@ -33,6 +33,21 @@ any asset, font, or library in a shipped game.
 - Creator Dashboard — https://create.roblox.com/dashboard
 - Teleport between places — https://create.roblox.com/docs/projects/teleport
 
+## Roblox docs, the agent way
+
+The documentation ships a machine-readable layer. Use it instead of guessing
+URLs or trusting training data.
+
+- LLM index of all 2,341 pages, with rules — https://create.roblox.com/docs/llms.txt
+- Semantic search, returns Markdown URLs — https://create.roblox.com/docs/api/search?q=particle%20emitter
+- Current API guidance JSON (status: stable, beta, deprecated) — https://create.roblox.com/docs/best-practices.json
+- Deprecated engine API inventory (595 members) — https://create.roblox.com/docs/reference/engine/deprecated.md
+- Engine API index (Luau, in-experience) — https://create.roblox.com/docs/reference/engine/llms.txt
+- Open Cloud API index (HTTP, from outside) — https://create.roblox.com/docs/cloud/llms.txt
+- Any doc page as Markdown: append `.md` to its URL
+
+Never fetch `llms-full.txt`: it is tens of megabytes and will exhaust context.
+
 ## Tools & libraries
 
 - Rojo (filesystem ↔ Studio sync) — https://rojo.space · https://github.com/rojo-rbx/rojo
