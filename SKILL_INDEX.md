@@ -1,6 +1,6 @@
 # Skill index and routing
 
-30 skills is too many to read in order. This file is the router: find the
+32 skills is too many to read in order. This file is the router: find the
 task, load one skill, ship. Written for both humans and agents.
 
 ## For an agent
@@ -31,6 +31,8 @@ averaged, hedged output. One skill plus its handoffs is the intended shape.
 | Make it playable on phone, pad and console | `roblox-input-and-controls` | Input Action System, focus, touch |
 | Ship more than one language | `roblox-localization` | Tables, translators, long strings |
 | Automate publishing or data from CI | `roblox-open-cloud-automation` | API keys, endpoints, rate limits |
+| Add tests or a CI gate | `roblox-testing-and-ci` | TestEZ, Lune, static checks, Actions |
+| Run events or update a live game | `roblox-liveops-events` | Cross-server messages, cadence, rollback |
 | Set a mood with light | `roblox-lighting-atmosphere` | Lighting technology, Atmosphere, post effects |
 | Make a character animation | `roblox-animation` | Editor, tracks, priorities, markers, IK |
 | Add particles, beams, trails | `roblox-vfx-particles` | Emitter anatomy, layering, mobile budget |

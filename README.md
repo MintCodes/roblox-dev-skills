@@ -8,11 +8,12 @@ and pay for: idea generation, market research, game design, building, Luau,
 UI, thumbnails, pricing, publishing, growth, analytics, and scaling to income,
 honestly, with no fake promises.
 
-Thirty detailed Claude / AI agent skills (12,300+ lines), a 13-module beginner
-course, a 34-chapter technical handbook, 230+ verified resource links, project
-templates, a runnable example project and a working Obsidian game-design vault.
+Thirty-two detailed Claude / AI agent skills (13,000+ lines), a 13-module
+beginner course, a 34-chapter technical handbook, 230+ verified resource links,
+project templates, a runnable example project and a working Obsidian
+game-design vault.
 
-By the numbers: 30 skills, 13 course modules, 34 handbook chapters, about
+By the numbers: 32 skills, 13 course modules, 34 handbook chapters, about
 39,000 words of handbook, 230+ checked links, 1 example project, 1 vault.
 Everything free, MIT, and dated where a fact could age.
 
@@ -86,7 +87,7 @@ python3 -m http.server -d site   # open http://localhost:8000
 If you read one part, read the AI workflow. It is the part most Roblox
 resources skip.
 
-## The library: 30 skills
+## The library: 32 skills
 
 ### Getting started
 | Skill | What it does |
@@ -136,6 +137,8 @@ resources skip.
 | [roblox-analytics-retention](skills/roblox-analytics-retention/SKILL.md) | Events, funnels, retention, what to fix first |
 | [roblox-performance-budget](skills/roblox-performance-budget/SKILL.md) | Profilers, frame and memory budgets, low-end testing |
 | [roblox-open-cloud-automation](skills/roblox-open-cloud-automation/SKILL.md) | API keys, CI publishing, data migration, rate limits |
+| [roblox-testing-and-ci](skills/roblox-testing-and-ci/SKILL.md) | TestEZ, Lune, static gates, GitHub Actions |
+| [roblox-liveops-events](skills/roblox-liveops-events/SKILL.md) | Events, cross-server messages, patch cadence |
 | [roblox-community-discord](skills/roblox-community-discord/SKILL.md) | Discord community, webhooks, moderation, events |
 
 ## How to find the right skill
@@ -150,7 +153,7 @@ and disambiguates the pairs that look alike.
 roblox-dev-skills/
 ├── course/        Zero to Hero course: 13 modules, 00-12
 ├── guide/         the handbook: 34 chapters, foundations to shipping
-├── skills/        30 SKILL.md skills, one folder each
+├── skills/        32 SKILL.md skills, one folder each
 ├── examples/      coin-rush, a runnable reference project
 ├── references/    Luau, RemoteEvents, DataStore limits, UI, thumbnails,
 │                  platform limits, skill authoring rules
