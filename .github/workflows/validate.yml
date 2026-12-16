@@ -16,6 +16,17 @@ jobs:
           python-version: "3.12"
       - name: Validate skills, README counts and relative links
         run: python3 scripts/validate_skills.py
+      - name: Luau syntax check (examples)
+        run: |
+          curl -sL -o /tmp/luau.zip https://github.com/luau-lang/luau/releases/latest/download/luau-ubuntu.zip
+          unzip -oq /tmp/luau.zip -d /tmp/luau-bin
+          fail=0
+          for f in $(find examples -name '*.lua'); do
+            if ! /tmp/luau-bin/luau-compile "$f" >/dev/null 2>/tmp/err; then
+              echo "FAIL $f"; cat /tmp/err; fail=1
+            fi
+          done
+          exit $fail
       - name: Check external links
         if: github.event_name == 'schedule'
         run: python3 scripts/check_links.py --quick

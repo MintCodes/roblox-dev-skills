@@ -120,8 +120,11 @@ alike. Three examples:
 ```
 roblox-dev-skills/
 ├── skills/        26 SKILL.md skills, one folder each
+├── examples/      coin-rush, a runnable reference project that
+│                  implements the 3-day path
 ├── references/    Cheatsheets: Luau, RemoteEvents, DataStore limits,
-│                  UI references, thumbnail/icon specs
+│                  UI references, thumbnail/icon specs, platform
+│                  limits, skill authoring rules
 ├── docs/          3-day sprint, install guides for Claude Code and
 │                  Cursor, FAQ, all in plain language
 ├── vault/         Working Obsidian vault: design doc, mechanics, UI refs,
