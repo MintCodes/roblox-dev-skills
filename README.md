@@ -1,10 +1,12 @@
 # Roblox Dev Skills
 
 A free library of Claude / AI agent skills for building Roblox games
-properly — not prompt stubs. Twelve detailed skills (200+ lines each)
-covering setup, Luau, UI, Blender assets, MCP workflows, data,
-security, monetization and launch, plus templates for an Obsidian
-game-design vault and Cursor rules.
+properly — not prompt stubs. Twenty-four detailed skills (387+ lines each, 11,322 lines total)
+covering setup, Luau, UI, animation, VFX, sound, lighting, maps,
+NPCs, combat, inventory, quests, trading, Blender assets, MCP
+workflows, data, security, monetization, analytics, community and
+launch — plus references, beginner docs, templates and a working
+Obsidian game-design vault.
 
 Built for Claude Code, Cursor, Codex and any tool that reads the
 Agent Skills format (`SKILL.md` with YAML frontmatter). Original
@@ -39,22 +41,70 @@ Open [`vault/`](vault/) in Obsidian — it's a working vault, not a
 screenshot. Curated links: [`RESOURCES.md`](RESOURCES.md).
 Filming content about it? [`tiktok-scripts.md`](tiktok-scripts.md).
 
-## The library
+## The library — 24 skills, organized
 
-| # | Skill | What it does |
-|---|---|---|
-| 1 | [roblox-project-setup](skills/roblox-project-setup/SKILL.md) | Rojo + Wally + Rokit + Selene + StyLua filesystem workflow |
-| 2 | [luau-scripting](skills/luau-scripting/SKILL.md) | Typed Luau, architecture, remotes, performance |
-| 3 | [roblox-mcp-workflow](skills/roblox-mcp-workflow/SKILL.md) | Official Studio MCP + Claude Code / Cursor, safely |
-| 4 | [roblox-ui-design](skills/roblox-ui-design/SKILL.md) | Reference images, Figma → Roblox, Scale-only UI that survives mobile |
-| 5 | [blender-to-roblox-assets](skills/blender-to-roblox-assets/SKILL.md) | Blender MCP → FBX → Studio asset pipeline |
-| 6 | [obsidian-game-vault](skills/obsidian-game-vault/SKILL.md) | Game design docs, UI reference boards, devlogs in Obsidian |
-| 7 | [datastore-profileservice](skills/datastore-profileservice/SKILL.md) | ProfileStore data saving that doesn't dupe or wipe |
-| 8 | [anti-exploit-security](skills/anti-exploit-security/SKILL.md) | Server authority, remote validation, sanity checks |
-| 9 | [monetization-gamepasses](skills/monetization-gamepasses/SKILL.md) | Gamepasses + dev products, idempotent ProcessReceipt |
-| 10 | [game-loop-design](skills/game-loop-design/SKILL.md) | Core/session/meta loops, onboarding, economy |
-| 11 | [publishing-launch-checklist](skills/publishing-launch-checklist/SKILL.md) | Creator Dashboard to launch day, without the traps |
-| 12 | [cursor-luau-rules](skills/cursor-luau-rules/SKILL.md) | Cursor rules + CLAUDE.md so AI writes Luau your way |
+### Getting Started
+| Skill | What it does |
+|---|---|
+| [roblox-project-setup](skills/roblox-project-setup/SKILL.md) | Rojo + Wally + Rokit + Selene + StyLua workflow |
+| [roblox-mcp-workflow](skills/roblox-mcp-workflow/SKILL.md) | Official Studio MCP + Claude Code / Cursor, safely |
+| [cursor-luau-rules](skills/cursor-luau-rules/SKILL.md) | Cursor rules + CLAUDE.md so AI writes Luau your way |
+| [obsidian-game-vault](skills/obsidian-game-vault/SKILL.md) | Design docs, UI reference boards, devlogs in Obsidian |
+| [game-loop-design](skills/game-loop-design/SKILL.md) | Core/session/meta loops, onboarding, economy |
+
+### Building
+| Skill | What it does |
+|---|---|
+| [luau-scripting](skills/luau-scripting/SKILL.md) | Typed Luau, architecture, remotes, performance |
+| [roblox-map-building](skills/roblox-map-building/SKILL.md) | Terrain, layout, performance, streaming |
+| [roblox-npc-ai](skills/roblox-npc-ai/SKILL.md) | Pathfinding, state machines, NPC behaviour |
+| [datastore-profileservice](skills/datastore-profileservice/SKILL.md) | ProfileStore saving that doesn't dupe or wipe |
+| [anti-exploit-security](skills/anti-exploit-security/SKILL.md) | Server authority, remote validation, sanity checks |
+
+### Systems
+| Skill | What it does |
+|---|---|
+| [roblox-combat-system](skills/roblox-combat-system/SKILL.md) | Server-validated combat, hitboxes, cooldowns |
+| [roblox-inventory-system](skills/roblox-inventory-system/SKILL.md) | Items, hotbar, stacking, saving |
+| [roblox-quest-system](skills/roblox-quest-system/SKILL.md) | Objectives, rewards, progression |
+| [roblox-trading-system](skills/roblox-trading-system/SKILL.md) | Safe player trading, anti-dupe, anti-scam |
+
+### Art & UI
+| Skill | What it does |
+|---|---|
+| [roblox-ui-design](skills/roblox-ui-design/SKILL.md) | Reference images, Figma → Roblox, mobile-safe UI |
+| [blender-to-roblox-assets](skills/blender-to-roblox-assets/SKILL.md) | Blender MCP → FBX → Studio pipeline |
+| [roblox-animation](skills/roblox-animation/SKILL.md) | Animation Editor, tracks, markers, blending |
+| [roblox-vfx-particles](skills/roblox-vfx-particles/SKILL.md) | Particles, beams, trails, performance |
+| [roblox-sound-design](skills/roblox-sound-design/SKILL.md) | SoundService, groups, 3D audio, music |
+| [roblox-lighting-atmosphere](skills/roblox-lighting-atmosphere/SKILL.md) | Lighting tech, Atmosphere, post effects, mood |
+
+### Shipping & Growth
+| Skill | What it does |
+|---|---|
+| [monetization-gamepasses](skills/monetization-gamepasses/SKILL.md) | Gamepasses + dev products, idempotent receipts |
+| [publishing-launch-checklist](skills/publishing-launch-checklist/SKILL.md) | Creator Dashboard to launch day |
+| [roblox-analytics-retention](skills/roblox-analytics-retention/SKILL.md) | Analytics events, retention, funnels |
+| [roblox-community-discord](skills/roblox-community-discord/SKILL.md) | Discord community, webhooks, moderation |
+
+## Folder map
+
+```
+roblox-dev-skills/
+├── skills/        24 detailed SKILL.md skills (above)
+├── references/    UI reference guide, Luau + remotes cheatsheets,
+│                  DataStore limits, thumbnail/icon guide
+├── docs/          Install Claude Code / Cursor, first game in
+│                  7 days, FAQ — beginner plain language
+├── vault/         Working Obsidian vault (open this folder):
+│                  design, mechanics, UI refs, assets, monetization,
+│                  playtests, dev log, marketing/TikTok tracker
+├── templates/     Cursor rules, CLAUDE.md, project configs,
+│                  Obsidian note templates
+├── RESOURCES.md   Categorized verified links: docs, tools, MCPs,
+│                  UI, assets, learning, communities
+└── tiktok-scripts.md
+```
 
 Templates in [`templates/`](templates/): Obsidian vault notes,
 Cursor `.mdc` rules, `CLAUDE.md`, `default.project.json`,
