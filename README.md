@@ -37,9 +37,8 @@ Roblox devs. Plain language, in order, day 1 to published game:
 | 11 | Playtest with friends, fix confusion | 6 vault playtests |
 | 12 | Publish it | 11 launch-checklist |
 
-Open [`vault/`](vault/) in Obsidian — it's a working vault, not a
+Download `roblox-dev-skills.zip`, unzip, open `vault/` in Obsidian — it's a working vault, not a
 screenshot. Curated links: [`RESOURCES.md`](RESOURCES.md).
-Filming content about it? [`tiktok-scripts.md`](tiktok-scripts.md).
 
 ## The library — 24 skills, organized
 
@@ -103,7 +102,6 @@ roblox-dev-skills/
 │                  Obsidian note templates
 ├── RESOURCES.md   Categorized verified links: docs, tools, MCPs,
 │                  UI, assets, learning, communities
-└── tiktok-scripts.md
 ```
 
 Templates in [`templates/`](templates/): Obsidian vault notes,
