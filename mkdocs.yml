@@ -1,6 +1,8 @@
 site_name: Roblox AI Development Handbook
-site_description: A full guide to building and shipping Roblox games with AI agents
+site_description: A free, complete guide to building and shipping Roblox games with AI agents
 site_url: https://mintcodes.github.io/roblox-dev-skills/
+repo_url: https://github.com/MintCodes/roblox-dev-skills
+repo_name: MintCodes/roblox-dev-skills
 theme:
   name: material
   palette:
@@ -10,6 +12,7 @@ theme:
   features:
     - navigation.sections
     - navigation.top
+    - navigation.indexes
     - content.code.copy
     - search.highlight
 markdown_extensions:
@@ -20,115 +23,50 @@ markdown_extensions:
   - pymdownx.highlight
   - pymdownx.superfences
   - pymdownx.details
-docs_dir: .
-exclude_docs: |
-  skills/
-  templates/
-  vault/
-  examples/
-  scripts/
-  .github/
-  LICENSE
-  roblox-dev-skills.zip
+docs_dir: .site_build/docs
+site_dir: site
 nav:
-  - Home:
-    - R
-    - E
-    - A
-    - D
-    - M
-    - E
-    - .
-    - m
-    - d
-  - How to use:
-    - g
-    - u
-    - i
-    - d
-    - e
-    - /
-    - 0
-    - 0
-    - -
-    - h
-    - o
-    - w
-    - -
-    - t
-    - o
-    - -
-    - u
-    - s
-    - e
-    - .
-    - m
-    - d
+  - Home: README.md
+  - How to use this repo: guide/00-how-to-use.md
   - Foundations:
-    - guide/part-1-foundations/01-the-roblox-platform.md
-    - guide/part-1-foundations/02-luau.md
-    - guide/part-1-foundations/03-studio-and-filesystem.md
-    - guide/part-1-foundations/04-project-architecture.md
-    - guide/part-1-foundations/05-debugging.md
+      - The Roblox platform model: guide/part-1-foundations/01-the-roblox-platform.md
+      - Luau for AI assisted development: guide/part-1-foundations/02-luau.md
+      - Studio and the filesystem: guide/part-1-foundations/03-studio-and-filesystem.md
+      - Project architecture: guide/part-1-foundations/04-project-architecture.md
+      - Debugging and errors: guide/part-1-foundations/05-debugging.md
   - The AI workflow:
-    - guide/part-2-ai-workflow/06-the-ai-dev-loop.md
-    - guide/part-2-ai-workflow/07-context-engineering.md
-    - guide/part-2-ai-workflow/08-prompt-patterns.md
-    - guide/part-2-ai-workflow/09-studio-mcp.md
-    - guide/part-2-ai-workflow/10-reviewing-ai-code.md
-    - guide/part-2-ai-workflow/11-testing.md
-    - guide/part-2-ai-workflow/12-agent-safety.md
+      - The AI development loop: guide/part-2-ai-workflow/06-the-ai-dev-loop.md
+      - Context engineering: guide/part-2-ai-workflow/07-context-engineering.md
+      - Prompt patterns: guide/part-2-ai-workflow/08-prompt-patterns.md
+      - Studio MCP reference: guide/part-2-ai-workflow/09-studio-mcp.md
+      - Reviewing AI code: guide/part-2-ai-workflow/10-reviewing-ai-code.md
+      - Testing with an agent: guide/part-2-ai-workflow/11-testing.md
+      - Agent safety: guide/part-2-ai-workflow/12-agent-safety.md
   - Systems:
-    - guide/part-3-systems/13-player-data.md
-    - guide/part-3-systems/14-economy.md
-    - guide/part-3-systems/15-combat.md
-    - guide/part-3-systems/16-inventory.md
-    - guide/part-3-systems/17-quests.md
-    - guide/part-3-systems/18-trading.md
-    - guide/part-3-systems/19-npcs.md
-    - guide/part-3-systems/20-ui-systems.md
+      - Player data: guide/part-3-systems/13-player-data.md
+      - Economy and progression: guide/part-3-systems/14-economy.md
+      - Combat: guide/part-3-systems/15-combat.md
+      - Inventory: guide/part-3-systems/16-inventory.md
+      - Quests: guide/part-3-systems/17-quests.md
+      - Trading: guide/part-3-systems/18-trading.md
+      - NPCs and enemies: guide/part-3-systems/19-npcs.md
+      - UI systems: guide/part-3-systems/20-ui-systems.md
   - Art and feel:
-    - guide/part-4-art/21-blender.md
-    - guide/part-4-art/22-lighting.md
-    - guide/part-4-art/23-vfx.md
-    - guide/part-4-art/24-animation.md
-    - guide/part-4-art/25-audio.md
+      - The Blender pipeline: guide/part-4-art/21-blender.md
+      - Materials and lighting: guide/part-4-art/22-lighting.md
+      - VFX: guide/part-4-art/23-vfx.md
+      - Animation: guide/part-4-art/24-animation.md
+      - Audio: guide/part-4-art/25-audio.md
   - Shipping:
-    - guide/part-5-shipping/26-performance.md
-    - guide/part-5-shipping/27-analytics.md
-    - guide/part-5-shipping/28-monetization.md
-    - guide/part-5-shipping/29-publishing.md
-    - guide/part-5-shipping/30-liveops.md
+      - Performance: guide/part-5-shipping/26-performance.md
+      - Analytics: guide/part-5-shipping/27-analytics.md
+      - Monetization: guide/part-5-shipping/28-monetization.md
+      - Publishing: guide/part-5-shipping/29-publishing.md
+      - Community and live operations: guide/part-5-shipping/30-liveops.md
   - Reference:
-    - guide/part-6-reference/31-glossary.md
-    - guide/part-6-reference/32-troubleshooting.md
-    - guide/part-6-reference/33-checklists.md
-    - guide/part-6-reference/34-further-reading.md
-  - Skill index:
-    - S
-    - K
-    - I
-    - L
-    - L
-    - _
-    - I
-    - N
-    - D
-    - E
-    - X
-    - .
-    - m
-    - d
-  - Resources:
-    - R
-    - E
-    - S
-    - O
-    - U
-    - R
-    - C
-    - E
-    - S
-    - .
-    - m
-    - d
+      - Glossary: guide/part-6-reference/31-glossary.md
+      - Troubleshooting: guide/part-6-reference/32-troubleshooting.md
+      - Checklists: guide/part-6-reference/33-checklists.md
+      - Where to go deeper: guide/part-6-reference/34-further-reading.md
+  - Skill index: SKILL_INDEX.md
+  - Resources: RESOURCES.md

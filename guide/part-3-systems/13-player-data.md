@@ -4,7 +4,7 @@ A save is the only part of your game you cannot patch back into existence. You c
 
 ## The problem
 
-Player data fails in four places, and the naive implementation fails at all four. `GetAsync` on join and `SetAsync` on leave has no answer for two servers loading the same player, a crash between the two calls, a new field added to an old save, or a load that errors and gets treated as "new player". Each of those produces the same support ticket: my stuff is gone.
+Player data fails in four places, and the naive implementation fails at each. `GetAsync` on join and `SetAsync` on leave has no answer for two servers loading the same player, a crash between the two calls, a new field added to an old save, or a load that errors and gets treated as "new player". Each of those produces the same support ticket: my stuff is gone.
 
 The fix is not a better retry loop. It is a different shape: one active session per player, one server allowed to write, a template that defines the shape, and a load that either succeeds or refuses to start the session.
 
@@ -25,9 +25,9 @@ local TEMPLATE = {
 }
 ```
 
-`_schemaVersion` exists from day one, even if you never migrate. Every field has a default that is safe for a brand-new player. Depth stays shallow enough that you can read the whole shape on one screen.
+`_schemaVersion` exists from day one, even if you never migrate. Every field has a safe default. Depth stays shallow enough to read on one screen.
 
-Store state, not history. Current coins, current inventory, current quest progress. Not every transaction, not every kill, not a log of the session. A key holds about 4 MB measured as JSON, and a normal profile is a few KB. If yours is near megabytes, something is being appended that should be summarised or moved out.
+Store state, not history. Current coins, current inventory, current quest progress. Not every transaction, not every kill, not a log of the session. A key holds about 4 MB as JSON; a normal profile is a few KB. Near megabytes means something is being appended that should be summarised or moved out.
 
 Decide where state lives before you write it:
 
@@ -38,7 +38,7 @@ Decide where state lives before you write it:
 | Global leaderboard | OrderedDataStore |
 | Matchmaking queue, cross-server event state | MemoryStoreService |
 
-Round state in the profile means a write per round for no reason. A leaderboard in the profile means reading every profile to render one board.
+Round state in the profile costs a write per round. A leaderboard in the profile means reading every profile to render one board.
 
 ## The server/client split
 
@@ -49,7 +49,7 @@ Two rules make that API worth having:
 1. Gameplay waits for `IsReady(player)`. A quest handler that fires before the profile loads either errors or, worse, grants into a table that is about to be replaced.
 2. Every mutator checks `profile:IsActive()` and does not yield between the check and the write. A `task.wait`, a remote call, or a DataStore call in that gap lets the session end underneath you, and the write lands in a profile that will never save.
 
-The client gets a projection, not the profile. Send a snapshot when the player is ready, then deltas for the fields the UI shows. The client asks to do things ("buy this", "equip that"); the server decides and replies with the new state. A client that can ask "what is player X's inventory" is a data leak with a remote attached.
+The client gets a projection, not the profile. Send a snapshot when the player is ready, then deltas for the fields the UI shows. The client asks to do things ("buy this", "equip that"); the server decides and replies. A client that can ask "what is player X's inventory" is a data leak with a remote attached.
 
 ## Saving and load failures
 
@@ -78,19 +78,19 @@ migrate(profile.Data)
 
 ## Schema versioning
 
-Version the shape and migrate in steps. One function per step, `migrate_1_to_2`, run in order, idempotent, no yields. Bump `_schemaVersion` as each step completes. Test against a fixture of the old shape, not against live data and not against your memory of what old saves look like.
+Version the shape and migrate in steps. One function per step, `migrate_1_to_2`, run in order, idempotent, no yields. Bump `_schemaVersion` as each step completes. Test against a fixture of the old shape, not live data.
 
-The classic failure is a rename without a migration. You change `Cash` to `Coins` in the template and ship. Reconcile adds `Coins = 0` to every old save and leaves `Cash` orphaned. Every returning player appears reset, and the data was there the whole time, which makes the investigation worse.
+The classic failure is a rename without a migration. You change `Cash` to `Coins` in the template and ship. Reconcile adds `Coins = 0` to every old save and leaves `Cash` orphaned. Every returning player appears reset, and the data was there the whole time.
 
-Keep migrations for the oldest version you still support. A player who has not logged in for a year is still a player.
+Keep migrations for the oldest version you still support. A player gone for a year is still a player.
 
 ## Failure cases
 
-**The double session.** A player joins server A, leaves, and rejoins fast enough to hit server B before the lock expires. Without session locking, both servers hold a copy and the last save wins. With locking, the second join gets a polite kick and a retry hint. That is the correct outcome, even though it looks like a bug to the player.
+**The double session.** A player joins server A, leaves, and rejoins fast enough to hit server B before the lock expires. Without locking, both servers hold a copy and the last save wins. With locking, the second join gets a polite kick and a retry hint. That is correct, though it looks like a bug.
 
 **The failed load treated as new.** A DataStore error makes the load return nil. The code creates a default profile and saves it on leave. Real progress is now overwritten with zeros. A failed load is never a new player.
 
-**The yield in the mutator.** A purchase checks `IsActive`, plays a confirmation animation with `task.wait`, then deducts. The player leaves during the animation. The item is granted, the deduction is written to a dead profile, and the economy has a free item in it.
+**The yield in the mutator.** A purchase checks `IsActive`, plays a confirmation animation with `task.wait`, then deducts. The player leaves during the animation. The item is granted, the deduction is written to a dead profile, and the economy has a free item.
 
 ## Do this now
 

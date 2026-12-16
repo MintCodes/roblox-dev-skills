@@ -1,6 +1,6 @@
 # Skill index and routing
 
-26 skills is too many to read in order. This file is the router: find the
+30 skills is too many to read in order. This file is the router: find the
 task, load one skill, ship. Written for both humans and agents.
 
 ## For an agent
@@ -27,6 +27,10 @@ averaged, hedged output. One skill plus its handoffs is the intended shape.
 | Write game design docs | `obsidian-game-vault` | Vault structure, notes, decision log |
 | Write or review Luau | `luau-scripting` | Typed Luau, architecture, remotes, performance |
 | Build a map or level | `roblox-map-building` | Blockout, terrain, streaming, sightlines |
+| Physics misbehaves or gets exploited | `roblox-physics-and-ownership` | Ownership, collision groups, Touched |
+| Make it playable on phone, pad and console | `roblox-input-and-controls` | Input Action System, focus, touch |
+| Ship more than one language | `roblox-localization` | Tables, translators, long strings |
+| Automate publishing or data from CI | `roblox-open-cloud-automation` | API keys, endpoints, rate limits |
 | Set a mood with light | `roblox-lighting-atmosphere` | Lighting technology, Atmosphere, post effects |
 | Make a character animation | `roblox-animation` | Editor, tracks, priorities, markers, IK |
 | Add particles, beams, trails | `roblox-vfx-particles` | Emitter anatomy, layering, mobile budget |
@@ -76,6 +80,8 @@ These pairs look alike. Pick by the question, not the keyword.
 | "Frame rate dies during fights" | `roblox-performance-budget` (measure first) |
 | "What should the game be?" | `game-loop-design` |
 | "Why do players quit?" | `roblox-analytics-retention` |
+| "A part flings players or falls through the floor" | `roblox-physics-and-ownership` |
+| "The console cannot reach my menu" | `roblox-input-and-controls` |
 | "How do I store what the player owns?" | `datastore-profileservice` |
 | "How do I stop players duplicating items?" | `roblox-trading-system` and `anti-exploit-security` |
 
@@ -90,15 +96,18 @@ before it.
 4. `roblox-mcp-workflow` connect the agent
 5. `luau-scripting` build the one mechanic
 6. `roblox-map-building` give it a place to happen
-7. `roblox-ui-design` make it readable
-8. `datastore-profileservice` make progress survive
-9. `anti-exploit-security` close the holes
-10. `roblox-performance-budget` prove it runs on a phone
-11. `roblox-lighting-atmosphere`, `roblox-vfx-particles`, `roblox-sound-design` make it feel good
-12. `roblox-analytics-retention` learn what players do
-13. `monetization-gamepasses` only after it is fun
-14. `publishing-launch-checklist` ship it
-15. `roblox-community-discord` keep it alive
+7. `roblox-physics-and-ownership` make the world behave
+8. `roblox-ui-design` make it readable
+9. `roblox-input-and-controls` make it playable on every device
+10. `datastore-profileservice` make progress survive
+11. `anti-exploit-security` close the holes
+12. `roblox-performance-budget` prove it runs on a phone
+13. `roblox-lighting-atmosphere`, `roblox-vfx-particles`, `roblox-sound-design` make it feel good
+14. `roblox-analytics-retention` learn what players do
+15. `monetization-gamepasses` only after it is fun
+16. `roblox-open-cloud-automation` automate the release
+17. `publishing-launch-checklist` ship it
+18. `roblox-community-discord` keep it alive
 
 ## Negative routing
 

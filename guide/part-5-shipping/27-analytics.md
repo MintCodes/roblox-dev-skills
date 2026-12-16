@@ -1,9 +1,8 @@
 # 27 Analytics
 
-A Roblox game gives you two kinds of feedback. Players tell you what they
-think, and the game shows you what they do. The first is loud and
-unrepresentative. The second is quiet and complete. Analytics is how you hear
-the second one.
+A Roblox game gives you two kinds of feedback: what players say, and what they
+do. The first is loud and unrepresentative. The second is quiet and complete.
+Analytics is how you hear the second one.
 
 ## Start with what Roblox measures for you
 
@@ -36,7 +35,6 @@ surface nobody needs.
 | Where does currency inflate? | economy sources versus sinks by system |
 | Did the update help? | equal-window cohorts before and after |
 | Which quest stalls players? | accept to complete funnel and time taken |
-| Is monetization healthy? | payer conversion and revenue per payer, your data |
 
 ## The schema is a file in the repo
 

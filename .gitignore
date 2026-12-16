@@ -4,3 +4,5 @@ scripts/link-report.csv
 build.rbxlx
 sourcemap.json
 *.log
+.site_build/
+site/

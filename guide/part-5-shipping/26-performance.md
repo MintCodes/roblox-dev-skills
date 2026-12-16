@@ -1,8 +1,8 @@
 # 26 Performance
 
-Performance is a number, not a feeling. The number is captured on the device
-your players own, at the moment the game is doing the most work. This chapter
-is how to capture it, read it, and move it without guessing.
+Performance is a number, not a feeling. It is captured on the device your
+players own, at the moment the game does the most work. This chapter is how to
+capture it, read it and move it without guessing.
 
 ## The budget you write down
 
@@ -35,7 +35,6 @@ a number is a wish, and a number without a scene is a rumour.
 |---|---|---|---|
 | Developer Console | Studio and live | `F9` | errors, memory tags, server heartbeat, per-script activity |
 | MicroProfiler | Studio and live | `Ctrl+Alt+F6` | which task eats the frame |
-| Performance Stats | in game | `Ctrl+Alt+F7` | memory, CPU, GPU, network, ping |
 | Scene Analysis | Studio | toolbar | which instances own the cost |
 | Network Simulation | Studio | `Alt+S` | latency, jitter and packet loss |
 | Performance Dashboard | Creator Dashboard | web | aggregate memory, frame rate, heartbeat, crashes |
@@ -44,10 +43,9 @@ The loop is: reproduce the worst moment, capture it, change one thing, capture
 again. If the bar you aimed at did not move, revert the change. A change you
 cannot measure is a guess with extra steps.
 
-Two traps. Measuring the average frame instead of the worst one hides the
-stutter players actually feel. Measuring in Studio with one local player
-measures code cost, not the live experience, because Studio has no real
-latency.
+Two traps: measuring the average frame hides the stutter players feel, and
+measuring in Studio with one local player measures code cost, not the live
+experience, because Studio has no real latency.
 
 ## Server and client are different budgets
 
@@ -62,7 +60,6 @@ excuse the other.
 | Everyone lags at once | server heartbeat |
 | One player stutters | that client, its device, its connection |
 | FPS falls as a round goes on | leaks: instances and connections |
-| FPS falls in one area | that scene: parts, lights, transparency |
 
 ## Server compute
 
@@ -78,8 +75,6 @@ The causes below are ordered by how often they are the answer.
    into one call per 0.1 seconds.
 5. **DataStore calls in hot paths.** Saving on every coin is a bottleneck and a
    throttling risk. Save on a timer and on leave.
-6. **String and table churn.** Building large strings per frame creates garbage
-   collection pressure. Cache formatted text.
 
 ## Client rendering
 
@@ -93,25 +88,20 @@ The causes below are ordered by how often they are the answer.
   fill rate.
 - **Lighting.** Many dynamic lights force rebuilds. `Future` is the most
   expensive technology; `ShadowMap` is the usual choice.
-- **Shadows.** `CastShadow = false` on small parts and anything the player will
-  never see cast.
-- **Texture memory.** Large unique textures add up. Reuse atlases, and keep UI
-  art at the size it is displayed.
 - **StreamingEnabled** cuts client memory and load time in large worlds. It also
-  adds streaming pauses and pop-in, so test the worst case: a player sprinting
-  into a dense area.
+  adds pauses and pop-in, so test a player sprinting into a dense area.
 - **UI.** Hundreds of frames with `UIScale` and `UIStroke` cost layout time. Use
-  one scrolling frame with pooled rows, not one frame per item rebuilt on every
+  one scrolling frame with pooled rows, not one frame per item rebuilt each
   update.
 
 ## Luau cost
 
 `Instance.new` is expensive; pool bullets, damage numbers and UI rows.
-`:GetChildren()` allocates; get descendants once or keep a registry. `task.wait`
-in a tight loop is not a scheduler; use `Heartbeat` with a time accumulator.
-`pcall` in a hot loop is measurable; validate once at the boundary. String
-concatenation in a loop builds garbage; use `table.concat`. Attribute and
-property writes replicate; write on the server only when state changes.
+`:GetChildren()` allocates; keep a registry. `task.wait` in a tight loop is not a
+scheduler; use `Heartbeat` with a time accumulator. `pcall` in a hot loop is
+measurable; validate at the boundary. String concatenation in a loop builds
+garbage; use `table.concat`. Property writes replicate; write only when state
+changes.
 
 ## Code that removes a per-frame scan
 
@@ -132,49 +122,28 @@ end)
 ```
 
 Compare that with `workspace:GetDescendants()` inside a `Heartbeat` loop. Same
-answer, wildly different cost. The same idea applies to remotes:
-
-```lua
--- server: at most one score update per player per 0.1s
-local pending = {}
-
-local function queueScore(player, amount)
-	pending[player] = (pending[player] or 0) + amount
-end
-
-task.spawn(function()
-	while true do
-		task.wait(0.1)
-		for player, amount in pending do
-			Remotes.scoreChanged:FireClient(player, amount)
-			pending[player] = nil
-		end
-	end
-end)
-```
-
-Both examples are small on purpose. Most performance work is not a clever
-algorithm. It is removing work that did not need to happen at that frequency.
+answer, wildly different cost. Remotes follow the same rule: batch to one call
+per 0.1 seconds instead of one per event. Most performance work is not a clever
+algorithm; it is removing work that did not need to happen at that frequency.
 
 ## The regression scene
 
 Pick one scene, one camera and one 20 second scripted run. Capture the same
-window every release. When the number moves, you know which release moved it.
-After launch, the Creator Dashboard Performance Dashboard reports aggregate
-client and server memory, frame rate, heartbeat and crashes, which is the only
-view you get of devices you do not own.
+window every release, so a moving number points at a release. After launch, the
+Creator Dashboard Performance Dashboard reports aggregate memory, frame rate,
+heartbeat and crashes, the only view you get of devices you do not own.
 
 ## Do this now
 
-Open your place, press Play, then `Ctrl+Alt+F6`. Capture five seconds during the
-busiest moment you can create. Name the biggest bar in one sentence and write its
-cost in milliseconds next to your budget. If there is no busy moment yet, there
-is nothing to profile; go build one.
+Press Play, then `Ctrl+Alt+F6`. Capture five seconds during the busiest moment
+you can create. Name the biggest bar in one sentence and write its cost in
+milliseconds next to your budget. If there is no busy moment yet, there is
+nothing to profile; go build one.
 
 ## Failure modes
 
-- Optimizing without a baseline, then claiming a win nobody can verify.
-- Testing on the development machine and calling it done.
+- Optimizing without a baseline.
+- Testing only on the development machine.
 - Assuming unions fix part count; they often trade it for triangles.
 - Shipping `Future` lighting to phones because it looked better on a desktop.
 - Enabling `StreamingEnabled` after the content exists, then fighting pop-in.

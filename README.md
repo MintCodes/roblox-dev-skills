@@ -1,97 +1,111 @@
-# Roblox Dev Skills — Zero to Hero
+# Roblox Dev Skills: Zero to Hero
 
 ![Roblox Dev Skills — Zero to Hero](assets/hero-banner.png)
+
+**A free full course, handbook and AI skills library for Roblox game dev.**
+From "I have no idea what to make" to a published game players can find, play
+and pay for: idea generation, market research, game design, building, Luau,
+UI, thumbnails, pricing, publishing, growth, analytics, and scaling to income,
+honestly, with no fake promises.
+
+Thirty detailed Claude / AI agent skills (12,300+ lines), a 13-module beginner
+course, a 34-chapter technical handbook, 230+ verified resource links, project
+templates, a runnable example project and a working Obsidian game-design vault.
+
+By the numbers: 30 skills, 13 course modules, 34 handbook chapters, about
+39,000 words of handbook, 230+ checked links, 1 example project, 1 vault.
+Everything free, MIT, and dated where a fact could age.
 
 [![Join our Discord](https://img.shields.io/badge/Join_our_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/WHJ6qtTfDH)
 [![Free Newsletter](https://img.shields.io/badge/Free_Newsletter-Subscribe-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://justins-newsletter-b04c9e.beehiiv.com/subscribe)
 [![Follow on X](https://img.shields.io/badge/Follow_%40mintvait-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/mintvait)
 [![MIT License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
+Built for Claude Code, Cursor, Codex and any tool that reads the Agent Skills
+format (`SKILL.md` with YAML frontmatter). Original content, MIT licence, no
+invented stats.
 
-**A free full course + AI skills library for Roblox game dev.**
-From "I have no idea what to make" to a published game players can
-find, play, and pay for: idea generation, market research, game
-design, building, Luau scripting, UI, high-CTR thumbnails (with
-reference-board workflow and how to prompt ChatGPT free image gen
-properly), pricing gamepasses, publishing, growth, analytics, and
-scaling to income — honestly, no fake promises.
-
-Plus 24 detailed Claude / AI agent skills (387+ lines each,
-11,322 lines total) that act as your AI crew for every step,
-references, beginner docs, templates, and a working Obsidian
-game-design vault.
-
-Built for Claude Code, Cursor, Codex and any tool that reads the
-Agent Skills format (`SKILL.md` with YAML frontmatter). Original
-content, MIT licence, no invented stats.
-
-> Note on tools: people ask about "CursorForge" for Roblox UI — we
-> could not verify a tool by that name exists. This library covers
-> the real stack instead: Cursor rules, Figma → Roblox import
-> plugins (FigBloxUI, RoImport), reference-image workflows, and the
-> official Roblox Studio MCP server.
+> Note on tools: people ask about "CursorForge" for Roblox UI. We could not
+> verify a tool by that name exists. This library covers the real stack
+> instead: Cursor rules, Figma to Roblox import plugins (FigBloxUI, RoImport),
+> reference-image workflows, and the official Roblox Studio MCP server.
 
 ![Course map](assets/course-map.png)
 
-## 🎓 Zero to Hero course — start here
+## Start here: three ways in
 
-The main repo for kids (and anyone) who want to become Roblox
-devs. Thirteen modules, plain language, exercises and checkpoints
-in every one. Full index: [`course/README.md`](course/README.md).
+| You want | Go to | Size |
+|---|---|---|
+| A guided beginner course | [`course/`](course/README.md) | 13 modules, plain language, exercises |
+| A published game in three days | [`docs/first-game-in-3-days.md`](docs/first-game-in-3-days.md) | 9 blocks, 9 hours |
+| The full technical manual | [`guide/`](guide/README.md) | 34 chapters, about 39,000 words |
+
+## Zero to Hero course: 13 modules
+
+The main path for kids (and anyone) who want to become Roblox devs. Exercises
+and checkpoints in every module. Full index: [`course/README.md`](course/README.md).
 
 | # | Module | What you learn |
 |---|---|---|
 | 00 | [Start Here](course/00-start-here.md) | How the course works, free setup: Studio, Claude, Cursor, Obsidian, Blender |
 | 01 | [Idea Generation](course/01-idea-generation.md) | Finding ideas, trends, genres that work, validating, scoring rubric |
-| 02 | [Market Research](course/02-market-research.md) | Reading charts, competitor teardowns, CCU/retention signals, finding a gap |
+| 02 | [Market Research](course/02-market-research.md) | Reading charts, competitor teardowns, CCU and retention signals, finding a gap |
 | 03 | [Game Design](course/03-game-design.md) | Core loop, progression, first 60 seconds, session design |
 | 04 | [Building in Studio](course/04-building-in-studio.md) | Maps, blockout, lighting, assets, Blender pipeline |
-| 05 | [Scripting Luau](course/05-scripting-luau.md) | Variables → remotes → data → security, debugging, using AI safely |
-| 06 | [UI Design](course/06-ui-design.md) | Reference images, scale vs offset, mobile-safe UI |
-| 07 | [Thumbnails & Icons](course/07-thumbnails-and-icons.md) | High-CTR thumbnails, reference boards, prompting ChatGPT free image gen |
-| 08 | [Monetization & Pricing](course/08-monetization-pricing.md) | Pricing gamepasses/dev products, psychology, discounts, experiments |
-| 09 | [Publishing](course/09-publishing.md) | Launch checklist, title/description SEO, private → public |
-| 10 | [Growth & Marketing](course/10-growth-marketing.md) | TikTok/Shorts, Discord, updates, algorithm basics |
-| 11 | [Analytics & Iteration](course/11-analytics-iteration.md) | D1/D7 retention, session length, fixing drop-off |
-| 12 | [Scaling to Income](course/12-scaling-to-income.md) | DevEx honestly, team, reinvesting, avoiding scams/burnout |
+| 05 | [Scripting Luau](course/05-scripting-luau.md) | Variables to remotes to data to security, debugging, using AI safely |
+| 06 | [UI Design](course/06-ui-design.md) | Reference images, Scale versus Offset, mobile-safe UI |
+| 07 | [Thumbnails and Icons](course/07-thumbnails-and-icons.md) | High-CTR thumbnails, reference boards, prompting image generators |
+| 08 | [Monetization and Pricing](course/08-monetization-pricing.md) | Pricing gamepasses and products, psychology, discounts, experiments |
+| 09 | [Publishing](course/09-publishing.md) | Launch checklist, title and description, private to public |
+| 10 | [Growth and Marketing](course/10-growth-marketing.md) | TikTok and Shorts, Discord, updates, algorithm basics |
+| 11 | [Analytics and Iteration](course/11-analytics-iteration.md) | D1 and D7 retention, session length, fixing drop-off |
+| 12 | [Scaling to Income](course/12-scaling-to-income.md) | DevEx honestly, team, reinvesting, avoiding scams and burnout |
 
-Download `roblox-dev-skills.zip`, unzip, open `vault/` in Obsidian — it's a working vault, not a
-screenshot. Curated links: [`RESOURCES.md`](RESOURCES.md).
+## The handbook: 34 chapters
 
-### The 12-day fast path (if you already have an idea)
+The technical manual, in six parts. Start at
+[`guide/README.md`](guide/README.md), or build it as a site with search:
 
-| Day | Do this | Skill |
-|---|---|---|
-| 1 | Install Studio + tools, make an empty place sync | 1 project-setup |
-| 2 | Connect Claude/Cursor to Studio | 3 mcp-workflow |
-| 3 | Write your game idea in the vault | 6 obsidian-vault |
-| 4–5 | Build ONE mechanic, ugly but fun | 2 luau + 10 game-loop |
-| 6 | Make the UI not break on phones | 4 ui-design |
-| 7 | Add one Blender asset | 5 blender-assets |
-| 8 | Save player data safely | 7 datastore |
-| 9 | Stop exploiters | 8 anti-exploit |
-| 10 | Add a gamepass (only if the game is fun) | 9 monetization |
-| 11 | Playtest with friends, fix confusion | 6 vault playtests |
-| 12 | Publish it | 11 launch-checklist |
+```bash
+pip install mkdocs-material
+./scripts/build_site.sh          # stages the markdown, builds site/
+python3 -m http.server -d site   # open http://localhost:8000
+```
 
-## The library — 24 skills, organized
+- **Foundations**: the platform model, Luau, Studio and the filesystem,
+  project architecture, debugging.
+- **The AI workflow**: the development loop, context engineering, prompt
+  patterns, the full Studio MCP tool reference, reviewing AI code, testing,
+  agent safety.
+- **Systems**: player data, economy, combat, inventory, quests, trading, NPCs,
+  UI.
+- **Art and feel**: Blender, lighting, VFX, animation, audio.
+- **Shipping**: performance, analytics, monetization, publishing, live ops.
+- **Reference**: glossary, troubleshooting, checklists, further reading.
 
-### Getting Started
+If you read one part, read the AI workflow. It is the part most Roblox
+resources skip.
+
+## The library: 30 skills
+
+### Getting started
 | Skill | What it does |
 |---|---|
-| [roblox-project-setup](skills/roblox-project-setup/SKILL.md) | Rojo + Wally + Rokit + Selene + StyLua workflow |
-| [roblox-mcp-workflow](skills/roblox-mcp-workflow/SKILL.md) | Official Studio MCP + Claude Code / Cursor, safely |
-| [cursor-luau-rules](skills/cursor-luau-rules/SKILL.md) | Cursor rules + CLAUDE.md so AI writes Luau your way |
-| [obsidian-game-vault](skills/obsidian-game-vault/SKILL.md) | Design docs, UI reference boards, devlogs in Obsidian |
-| [game-loop-design](skills/game-loop-design/SKILL.md) | Core/session/meta loops, onboarding, economy |
+| [roblox-project-setup](skills/roblox-project-setup/SKILL.md) | Rojo, Wally, Rokit, Selene, StyLua, CI |
+| [roblox-mcp-workflow](skills/roblox-mcp-workflow/SKILL.md) | Official Studio MCP, safe inspect-edit-playtest loop |
+| [cursor-luau-rules](skills/cursor-luau-rules/SKILL.md) | Cursor rules and CLAUDE.md so AI writes Luau your way |
+| [roblox-docs-retrieval](skills/roblox-docs-retrieval/SKILL.md) | Live docs search instead of guessed APIs |
+| [obsidian-game-vault](skills/obsidian-game-vault/SKILL.md) | Design docs, UI reference boards, devlogs |
+| [game-loop-design](skills/game-loop-design/SKILL.md) | Core, session and meta loops, onboarding, economy |
 
 ### Building
 | Skill | What it does |
 |---|---|
 | [luau-scripting](skills/luau-scripting/SKILL.md) | Typed Luau, architecture, remotes, performance |
-| [roblox-map-building](skills/roblox-map-building/SKILL.md) | Terrain, layout, performance, streaming |
-| [roblox-npc-ai](skills/roblox-npc-ai/SKILL.md) | Pathfinding, state machines, NPC behaviour |
-| [datastore-profileservice](skills/datastore-profileservice/SKILL.md) | ProfileStore saving that doesn't dupe or wipe |
+| [roblox-physics-and-ownership](skills/roblox-physics-and-ownership/SKILL.md) | Network ownership, collision groups, Touched, raycasts |
+| [roblox-map-building](skills/roblox-map-building/SKILL.md) | Terrain, layout, sightlines, streaming |
+| [roblox-npc-ai](skills/roblox-npc-ai/SKILL.md) | Pathfinding, state machines, NPC budgets |
+| [datastore-profileservice](skills/datastore-profileservice/SKILL.md) | Session-locked saving that does not dupe or wipe |
 | [anti-exploit-security](skills/anti-exploit-security/SKILL.md) | Server authority, remote validation, sanity checks |
 
 ### Systems
@@ -100,166 +114,134 @@ screenshot. Curated links: [`RESOURCES.md`](RESOURCES.md).
 | [roblox-combat-system](skills/roblox-combat-system/SKILL.md) | Server-validated combat, hitboxes, cooldowns |
 | [roblox-inventory-system](skills/roblox-inventory-system/SKILL.md) | Items, hotbar, stacking, saving |
 | [roblox-quest-system](skills/roblox-quest-system/SKILL.md) | Objectives, rewards, progression |
-| [roblox-trading-system](skills/roblox-trading-system/SKILL.md) | Safe player trading, anti-dupe, anti-scam |
+| [roblox-trading-system](skills/roblox-trading-system/SKILL.md) | Atomic player trades, anti-dupe, anti-scam |
 
-### Art & UI
+### Art, UI and feel
 | Skill | What it does |
 |---|---|
-| [roblox-ui-design](skills/roblox-ui-design/SKILL.md) | Reference images, Figma → Roblox, mobile-safe UI |
-| [blender-to-roblox-assets](skills/blender-to-roblox-assets/SKILL.md) | Blender MCP → FBX → Studio pipeline |
-| [roblox-animation](skills/roblox-animation/SKILL.md) | Animation Editor, tracks, markers, blending |
-| [roblox-vfx-particles](skills/roblox-vfx-particles/SKILL.md) | Particles, beams, trails, performance |
-| [roblox-sound-design](skills/roblox-sound-design/SKILL.md) | SoundService, groups, 3D audio, music |
-| [roblox-lighting-atmosphere](skills/roblox-lighting-atmosphere/SKILL.md) | Lighting tech, Atmosphere, post effects, mood |
+| [roblox-ui-design](skills/roblox-ui-design/SKILL.md) | Reference images, Figma to Roblox, mobile-safe layout |
+| [roblox-input-and-controls](skills/roblox-input-and-controls/SKILL.md) | Input Action System, touch, gamepad, console focus |
+| [roblox-localization](skills/roblox-localization/SKILL.md) | LocalizationTable, translators, long strings, RTL |
+| [blender-to-roblox-assets](skills/blender-to-roblox-assets/SKILL.md) | Blender MCP to FBX to Studio, triangle budgets |
+| [roblox-animation](skills/roblox-animation/SKILL.md) | Animation Editor, tracks, priorities, markers, IK |
+| [roblox-vfx-particles](skills/roblox-vfx-particles/SKILL.md) | Particles, beams, trails, layering, mobile cost |
+| [roblox-sound-design](skills/roblox-sound-design/SKILL.md) | SoundGroups, 3D audio, music, licensing |
+| [roblox-lighting-atmosphere](skills/roblox-lighting-atmosphere/SKILL.md) | Lighting technology, Atmosphere, post effects, mood |
 
-### Shipping & Growth
+### Shipping and growth
 | Skill | What it does |
 |---|---|
-| [monetization-gamepasses](skills/monetization-gamepasses/SKILL.md) | Gamepasses + dev products, idempotent receipts |
-| [publishing-launch-checklist](skills/publishing-launch-checklist/SKILL.md) | Creator Dashboard to launch day |
-| [roblox-analytics-retention](skills/roblox-analytics-retention/SKILL.md) | Analytics events, retention, funnels |
-| [roblox-community-discord](skills/roblox-community-discord/SKILL.md) | Discord community, webhooks, moderation |
+| [monetization-gamepasses](skills/monetization-gamepasses/SKILL.md) | Gamepasses and products, idempotent receipts, odds |
+| [publishing-launch-checklist](skills/publishing-launch-checklist/SKILL.md) | Creator Dashboard to launch day, no traps |
+| [roblox-analytics-retention](skills/roblox-analytics-retention/SKILL.md) | Events, funnels, retention, what to fix first |
+| [roblox-performance-budget](skills/roblox-performance-budget/SKILL.md) | Profilers, frame and memory budgets, low-end testing |
+| [roblox-open-cloud-automation](skills/roblox-open-cloud-automation/SKILL.md) | API keys, CI publishing, data migration, rate limits |
+| [roblox-community-discord](skills/roblox-community-discord/SKILL.md) | Discord community, webhooks, moderation, events |
 
-## Folder map
+## How to find the right skill
+
+Do not read 30 skills. Read one, then its handoffs.
+[`SKILL_INDEX.md`](SKILL_INDEX.md) routes by task, by situation and by role,
+and disambiguates the pairs that look alike.
+
+## What is inside
 
 ```
 roblox-dev-skills/
 ├── course/        Zero to Hero course: 13 modules, 00-12
-├── skills/        24 detailed SKILL.md skills (above)
-├── references/    UI reference guide, Luau + remotes cheatsheets,
-│                  DataStore limits, thumbnail/icon guide
-├── docs/          Install Claude Code / Cursor, first game in
-│                  7 days, FAQ — beginner plain language
-├── vault/         Working Obsidian vault (open this folder):
-│                  design, mechanics, UI refs, assets, monetization,
-│                  playtests, dev log, marketing/TikTok tracker
-├── templates/     Cursor rules, CLAUDE.md, project configs,
-│                  Obsidian note templates
-├── RESOURCES.md   Categorized verified links: docs, tools, MCPs,
-│                  UI, assets, learning, communities
+├── guide/         the handbook: 34 chapters, foundations to shipping
+├── skills/        30 SKILL.md skills, one folder each
+├── examples/      coin-rush, a runnable reference project
+├── references/    Luau, RemoteEvents, DataStore limits, UI, thumbnails,
+│                  platform limits, skill authoring rules
+├── docs/          3-day sprint, install guides, FAQ
+├── vault/         Working Obsidian vault: design, mechanics, UI refs,
+│                  data model, economy, playtests, devlog, decisions
+├── templates/     Cursor rules, CLAUDE.md, project configs, CI, vault notes
+├── scripts/       validate_skills.py, check_links.py, build_zip.sh,
+│                  build_site.sh
+├── SKILL_INDEX.md Route by task, situation and role
+├── RESOURCES.md   230+ verified links with licence notes
+└── AGENTS.md      Instructions for coding agents entering this repo
 ```
-
-Templates in [`templates/`](templates/): Obsidian vault notes,
-Cursor `.mdc` rules, `CLAUDE.md`, `default.project.json`,
-`rokit.toml`, `wally.toml`.
 
 ## Install
 
 ```bash
 git clone https://github.com/MintCodes/roblox-dev-skills
-# Claude Code (all skills):
+# Claude Code, all skills:
 cp -r roblox-dev-skills/skills/* ~/.claude/skills/
 # Or one skill:
 cp -r roblox-dev-skills/skills/roblox-ui-design ~/.claude/skills/
 ```
 
-Cursor: copy `templates/cursor-rules/roblox-luau.mdc` into your
-project's `.cursor/rules/`, and the skills folder anywhere Cursor
-reads skills. Any other AI: paste a `SKILL.md` as instructions.
+Cursor: copy `templates/cursor-rules/roblox-luau.mdc` into your project's
+`.cursor/rules/`, and `templates/claude/CLAUDE.md` to the project root. Codex
+and other agents: point them at `AGENTS.md` and `SKILL_INDEX.md`.
 
-## Step-by-step: zero to shipping with AI
+Verify the copy:
 
-### 1. Set up the toolchain (skill 1)
-Install Rokit, pin Rojo/Wally/Selene/StyLua/luau-lsp in
-`rokit.toml`, `rokit install`, `rojo init`. Filesystem is the source
-of truth; Studio is the build target. `rojo serve` for live sync,
-`rojo build` for CI/publish.
-
-### 2. Connect Claude to Studio via MCP (skill 3)
-Update Studio → open a place → **Assistant → … → Manage MCP
-Servers → Enable Studio as MCP server** → **Quick connect** →
-turn on **Claude Code** (or Cursor). Manual Windows alternative:
-
-```bat
-claude mcp add --transport stdio --scope user Roblox_Studio -- cmd.exe /c %LOCALAPPDATA%\Roblox\mcp.bat
+```bash
+python3 roblox-dev-skills/scripts/validate_skills.py
 ```
 
-Roblox also publishes an official Claude Code plugin: run
-`/plugin`, search **Roblox Studio**, install. The old standalone
-`studio-rust-mcp-server` is deprecated — use the built-in server.
-Only connect clients you trust: MCP can read and modify your place.
-
-### 3. Design in Obsidian first (skill 6)
-Copy `templates/obsidian-vault/` into a vault. One note per system,
-UI reference images in `03 UI References`, decisions logged, playtest
-notes dated. Feed the relevant notes to Claude/Cursor as context —
-the agent builds what you designed, not what it guesses.
-
-### 4. UI from references, not vibes (skill 4)
-Collect reference screenshots in the vault → mock in Figma at
-1920×1080 → build native in Studio: **Scale only, Offset 0**,
-AnchorPoint 0.5, UIStroke ScaledSize, UICorner in Scale,
-TextScaled + UITextSizeConstraint, DeviceSafeInsets. Detailed art
-exports as images (9-slice), layout/text stays native. Always do
-the phone pass in the device emulator.
-
-### 5. Assets through Blender MCP (skill 5)
-Reference image → model in Blender (agent drives it via Blender
-MCP) → 1 unit = 1 stud, far under the 20,000-triangle mesh limit →
-apply transforms, set pivot → FBX export (scale 0.01) → Import 3D
-in Studio → CollisionFidelity + SurfaceAppearance → screenshot in
-context. Check licences on any imported asset (CC0 ≠ everything).
-
-### 6. Data, security, money (skills 7–9)
-ProfileStore session-locked saves, server validates every remote,
-exactly one `ProcessReceipt`, grant + save before
-`PurchaseGranted`, odds shown for paid random items. These three
-skills are where AI-generated Roblox code usually breaks — read
-them before you ship, not after an exploiter does.
-
-### 7. Launch (skill 11)
-Honest icon/thumbnail, age questionnaire answered truthfully,
-asset licence audit, private playtest → public, analytics on,
-update cadence planned, rollback ready.
+Download `roblox-dev-skills.zip` if you want the whole library in one file.
+Open `vault/` in Obsidian: it is a working vault, not a screenshot.
 
 ## The stack at a glance
 
 | Layer | Tool |
 |---|---|
-| Editor / agent | Claude Code, Cursor |
-| Studio bridge | Official Roblox Studio MCP (built-in) |
+| Editor / agent | Claude Code, Cursor, Codex |
+| Studio bridge | Official Roblox Studio MCP (built in) |
 | Sync | Rojo |
 | Packages | Wally (Pesde is a newer alternative) |
 | Toolchain pinning | Rokit |
 | Lint / format | Selene / StyLua |
 | Types | luau-lsp + sourcemap |
 | Data | ProfileStore (ProfileService successor) |
-| UI design | Figma + reference images, FigBloxUI/RoImport optional |
-| 3D assets | Blender + Blender MCP |
+| UI design | Figma plus reference images, FigBloxUI or RoImport optional |
+| 3D assets | Blender plus Blender MCP |
 | Design docs | Obsidian vault |
-| Framework | Plain modules + bootstrap (Knit is archived — don't start new projects on it; Flamework if you're on roblox-ts) |
+| Framework | Plain modules plus a bootstrap. Knit is archived, do not start new projects on it. Flamework if you are on roblox-ts |
 
 ## Rules every skill follows
 
-- Server is authority; the client is untrusted, always
-- Honest proof: no fake stats, thumbnails show the real game
-- Synthetic examples are labelled synthetic
-- Human reviews and playtests before publishing
-- No copied assets, code or UI from other games
+- Server is authority. The client is untrusted, always.
+- Honest proof: no fake stats, thumbnails show the real game.
+- Synthetic examples are labelled synthetic.
+- Human reviews and playtests before publishing.
+- No copied assets, code or UI from other games.
 
-## Who made this
+## Contributing
 
-Justin Vaitkus ([@mintvait](https://x.com/mintvait)) — I also build
-[Impostro](https://impostro.com), lookalike-domain monitoring.
-Fake games and impersonator places are the same problem as phishing
-domains: check yours free at
-[impostro.com/lookalike-domain-checker](https://impostro.com/lookalike-domain-checker).
+Read [`SKILL_INDEX.md`](SKILL_INDEX.md) first so a new skill does not duplicate
+an existing one. The house shape and review rubric are in
+[`references/skill-authoring.md`](references/skill-authoring.md). Run
+`python3 scripts/validate_skills.py` and
+`python3 scripts/check_links.py --quick` before opening a PR. Dead links get
+removed, not left to rot.
 
-New skills and products land in my newsletter first — link in bio.
-MIT licence. PRs welcome; keep examples synthetic and claims honest.
-
-
-## 💰 Price it right
+## Price it right
 
 ![Price it right](assets/monetization.png)
 
-Module 08 covers gamepass/dev-product pricing, tiers, bundles and
-experiments — honestly, no income promises.
+Module 08 covers gamepass and developer-product pricing, tiers, bundles and
+experiments, honestly, with no income promises.
 
-## 💬 Community
+## Community
 
 [![Join our Discord](https://img.shields.io/badge/Join_our_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/WHJ6qtTfDH)
 
 Get new skills and workflows by email:
 
 [![Free Newsletter](https://img.shields.io/badge/Free_Newsletter-Subscribe-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://justins-newsletter-b04c9e.beehiiv.com/subscribe)
+
+## Who made this
+
+Justin Vaitkus ([@mintvait](https://x.com/mintvait)). I also build
+[Impostro](https://impostro.com), lookalike-domain monitoring. Fake games and
+impersonator places are the same problem as phishing domains: check yours free
+at [impostro.com/lookalike-domain-checker](https://impostro.com/lookalike-domain-checker).
+
+MIT licence. PRs welcome; keep examples synthetic and claims honest.
