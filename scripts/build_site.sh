@@ -7,7 +7,7 @@ cd "$(dirname "$0")/.."
 rm -rf .site_build site
 mkdir -p .site_build/docs
 
-for item in guide docs references skills examples vault templates; do
+for item in course guide docs references skills examples vault templates assets; do
   cp -r "$item" .site_build/docs/
 done
 for file in README.md SKILL_INDEX.md RESOURCES.md AGENTS.md; do

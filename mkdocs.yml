@@ -28,6 +28,21 @@ site_dir: site
 nav:
   - Home: README.md
   - How to use this repo: guide/00-how-to-use.md
+  - Zero to Hero course:
+      - Course index: course/README.md
+      - "00 Start Here": course/00-start-here.md
+      - "01 Idea Generation": course/01-idea-generation.md
+      - "02 Market Research": course/02-market-research.md
+      - "03 Game Design": course/03-game-design.md
+      - "04 Building in Studio": course/04-building-in-studio.md
+      - "05 Scripting Luau": course/05-scripting-luau.md
+      - "06 UI Design": course/06-ui-design.md
+      - "07 Thumbnails and Icons": course/07-thumbnails-and-icons.md
+      - "08 Monetization and Pricing": course/08-monetization-pricing.md
+      - "09 Publishing": course/09-publishing.md
+      - "10 Growth and Marketing": course/10-growth-marketing.md
+      - "11 Analytics and Iteration": course/11-analytics-iteration.md
+      - "12 Scaling to Income": course/12-scaling-to-income.md
   - Foundations:
       - The Roblox platform model: guide/part-1-foundations/01-the-roblox-platform.md
       - Luau for AI assisted development: guide/part-1-foundations/02-luau.md

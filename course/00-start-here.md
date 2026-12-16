@@ -75,7 +75,7 @@ There is no fixed schedule. A module might take you one evening or
 one week. Both are fine. What matters is the order, not the speed.
 
 If you want a fast first win alongside the course, the repo also has
-a one-week mini-path: [Your First Game in 7 Days](../docs/first-game-in-7-days.md).
+a one-week mini-path: [Your First Game in 7 Days](../docs/first-game-in-3-days.md).
 Think of that as a warm-up lap. This course is the full training.
 
 ---
@@ -140,7 +140,7 @@ Pick one to start. You can try the other later; your skills transfer.
 - **Cost:** free for personal use.
 - **Get it:** obsidian.md, then open this repo's `vault/` folder
   inside Obsidian. It is a ready-made game-design notebook.
-- **Start at:** [vault Start Here](../vault/00%20Start%20Here/START%20HERE.md).
+- **Start at:** [vault Start Here](../vault/README.md).
 
 If Obsidian feels like too much on day one, a paper notebook works
 for the first modules. But try the vault — future-you will thank
@@ -321,7 +321,7 @@ Do these now, in order. Tick each one off.
       walk around for one minute.
 - [ ] Move one part, recolour it, resize it, then undo with Ctrl+Z.
 - [ ] Install Obsidian and open this repo's `vault/` folder.
-      Read [Start Here](../vault/00%20Start%20Here/START%20HERE.md).
+      Read [Start Here](../vault/README.md).
 - [ ] In the vault dev log, write today's date and one sentence:
       "I am starting Zero to Hero. My first game will be small."
 - [ ] Choose Claude Code or Cursor and follow its install guide:

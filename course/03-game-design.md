@@ -132,9 +132,9 @@ An **economy** is just: where currency comes from, and where it goes.
 Synthetic example (invented): serving a ghost = 5 coins (source). First recipe unlock = 20 coins (sink, ~4 serves — first session ✓). Next = 60, then 150. Gentle growth, always something to want.
 
 Track economy decisions in your vault's
-[Monetization Tracker](../vault/05%20Monetization/Monetization%20Tracker.md)
+[Monetization Tracker](../vault/05%20Systems/Monetization%20Tracker.md)
 and the reasoning in the
-[Decision Log](../vault/01%20Design/Decision%20Log.md).
+[Decision Log](../vault/09%20Decisions/Decision%20Log.md).
 
 ---
 
@@ -318,7 +318,7 @@ For now, eyes and notes beat dashboards.
       honest cut list and biggest risk.
 - [ ] Read the [game-loop-design](../skills/game-loop-design/SKILL.md)
       skill and note one thing it made you change, in the
-      [Decision Log](../vault/01%20Design/Decision%20Log.md).
+      [Decision Log](../vault/09%20Decisions/Decision%20Log.md).
 - [ ] Tell your one sentence + first-60-seconds script to a real
       person. Note where they look confused or excited.
 

@@ -286,14 +286,14 @@ Research you do not write down evaporates. Set up a notebook now:
 4. Link the note from your
    [Game Design Doc](../vault/01%20Design/Game%20Design%20Doc.md)
    and log the session in your dev log. Record *decisions and why*
-   in the [Decision Log](../vault/01%20Design/Decision%20Log.md) —
+   in the [Decision Log](../vault/09%20Decisions/Decision%20Log.md) —
    for example, why finalist B beat finalist A.
 
 The [obsidian-game-vault](../skills/obsidian-game-vault/SKILL.md)
 skill explains linking and organising notes so future-you can
 actually find them. Collect visual references (screenshots you
 study, with notes on *why*) on the
-[UI Reference Board](../vault/03%20UI%20References/UI%20Reference%20Board.md);
+[UI Reference Board](../vault/03%20UI/UI%20Reference%20Board.md);
 see also the [UI reference guide](../references/ui-reference-guide.md).
 Studying references is learning; reusing someone's art is not.
 
