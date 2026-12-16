@@ -5,8 +5,8 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 rm -f roblox-dev-skills.zip
 zip -rq roblox-dev-skills.zip \
-  course skills references docs templates vault examples guide \
-  README.md SKILL_INDEX.md RESOURCES.md AGENTS.md LICENSE \
+  course prompts skills references docs templates vault examples guide \
+  README.md SKILL_INDEX.md RESOURCES.md AGENTS.md QUICKSTART.md LICENSE \
   -x '*/.DS_Store' '*/.obsidian/workspace*' '*/__pycache__/*'
 unzip -l roblox-dev-skills.zip | tail -3
 echo "rebuilt roblox-dev-skills.zip"

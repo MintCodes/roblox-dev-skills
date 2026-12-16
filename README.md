@@ -8,13 +8,13 @@ and pay for: idea generation, market research, game design, building, Luau,
 UI, thumbnails, pricing, publishing, growth, analytics, and scaling to income,
 honestly, with no fake promises.
 
-Thirty-two detailed Claude / AI agent skills (13,000+ lines), a 13-module
-beginner course, a 34-chapter technical handbook, 230+ verified resource links,
-project templates, a runnable example project and a working Obsidian
-game-design vault.
+Thirty-four detailed Claude / AI agent skills (13,600+ lines), a 13-module
+beginner course, a 34-chapter technical handbook, a 48-prompt library, a quiz
+bank, 230+ verified resource links, project templates, a runnable example
+project and a working Obsidian game-design vault.
 
-By the numbers: 32 skills, 13 course modules, 34 handbook chapters, about
-39,000 words of handbook, 230+ checked links, 1 example project, 1 vault.
+By the numbers: 34 skills, 13 course modules, 34 handbook chapters, 48 prompts,
+about 39,000 words of handbook, 230+ checked links, 1 example project, 1 vault.
 Everything free, MIT, and dated where a fact could age.
 
 [![Join our Discord](https://img.shields.io/badge/Join_our_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/WHJ6qtTfDH)
@@ -37,9 +37,12 @@ invented stats.
 
 | You want | Go to | Size |
 |---|---|---|
+| Set up in ten minutes | [`QUICKSTART.md`](QUICKSTART.md) | Studio, Rojo, agent connected |
 | A guided beginner course | [`course/`](course/README.md) | 13 modules, plain language, exercises |
 | A published game in three days | [`docs/first-game-in-3-days.md`](docs/first-game-in-3-days.md) | 9 blocks, 9 hours |
 | The full technical manual | [`guide/`](guide/README.md) | 34 chapters, about 39,000 words |
+| Prompts to give an agent | [`prompts/`](prompts/README.md) | 48 specifications by job |
+| To check what stuck | [`course/quiz-bank.md`](course/quiz-bank.md) | 40 questions with answers |
 
 ## Zero to Hero course: 13 modules
 
@@ -91,7 +94,7 @@ switch is on.
 If you read one part, read the AI workflow. It is the part most Roblox
 resources skip.
 
-## The library: 32 skills
+## The library: 34 skills
 
 ### Getting started
 | Skill | What it does |
@@ -127,6 +130,7 @@ resources skip.
 | [roblox-ui-design](skills/roblox-ui-design/SKILL.md) | Reference images, Figma to Roblox, mobile-safe layout |
 | [roblox-input-and-controls](skills/roblox-input-and-controls/SKILL.md) | Input Action System, touch, gamepad, console focus |
 | [roblox-localization](skills/roblox-localization/SKILL.md) | LocalizationTable, translators, long strings, RTL |
+| [roblox-ui-art-pipeline](skills/roblox-ui-art-pipeline/SKILL.md) | 9-slice, image budgets, Figma export, icons |
 | [blender-to-roblox-assets](skills/blender-to-roblox-assets/SKILL.md) | Blender MCP to FBX to Studio, triangle budgets |
 | [roblox-animation](skills/roblox-animation/SKILL.md) | Animation Editor, tracks, priorities, markers, IK |
 | [roblox-vfx-particles](skills/roblox-vfx-particles/SKILL.md) | Particles, beams, trails, layering, mobile cost |
@@ -142,6 +146,7 @@ resources skip.
 | [roblox-performance-budget](skills/roblox-performance-budget/SKILL.md) | Profilers, frame and memory budgets, low-end testing |
 | [roblox-open-cloud-automation](skills/roblox-open-cloud-automation/SKILL.md) | API keys, CI publishing, data migration, rate limits |
 | [roblox-testing-and-ci](skills/roblox-testing-and-ci/SKILL.md) | TestEZ, Lune, static gates, GitHub Actions |
+| [roblox-moderation-and-safety](skills/roblox-moderation-and-safety/SKILL.md) | Text filtering, reports, age ratings, safe design |
 | [roblox-liveops-events](skills/roblox-liveops-events/SKILL.md) | Events, cross-server messages, patch cadence |
 | [roblox-community-discord](skills/roblox-community-discord/SKILL.md) | Discord community, webhooks, moderation, events |
 
@@ -155,9 +160,11 @@ and disambiguates the pairs that look alike.
 
 ```
 roblox-dev-skills/
-├── course/        Zero to Hero course: 13 modules, 00-12
+├── course/        Zero to Hero course: 13 modules, quiz bank, progress
+├── prompts/       48 prompt specifications by job
+├── QUICKSTART.md  ten minutes to a working setup
 ├── guide/         the handbook: 34 chapters, foundations to shipping
-├── skills/        32 SKILL.md skills, one folder each
+├── skills/        34 SKILL.md skills, one folder each
 ├── examples/      coin-rush, a runnable reference project
 ├── references/    Luau, RemoteEvents, DataStore limits, UI, thumbnails,
 │                  platform limits, skill authoring rules

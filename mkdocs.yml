@@ -27,6 +27,7 @@ docs_dir: .site_build/docs
 site_dir: site
 nav:
   - Home: README.md
+  - Quickstart: QUICKSTART.md
   - How to use this repo: guide/00-how-to-use.md
   - Zero to Hero course:
       - Course index: course/README.md
@@ -43,6 +44,8 @@ nav:
       - "10 Growth and Marketing": course/10-growth-marketing.md
       - "11 Analytics and Iteration": course/11-analytics-iteration.md
       - "12 Scaling to Income": course/12-scaling-to-income.md
+      - Quiz bank: course/quiz-bank.md
+      - Progress tracker: course/progress.md
   - Foundations:
       - The Roblox platform model: guide/part-1-foundations/01-the-roblox-platform.md
       - Luau for AI assisted development: guide/part-1-foundations/02-luau.md
@@ -83,5 +86,11 @@ nav:
       - Troubleshooting: guide/part-6-reference/32-troubleshooting.md
       - Checklists: guide/part-6-reference/33-checklists.md
       - Where to go deeper: guide/part-6-reference/34-further-reading.md
+  - Prompt library:
+      - Why these prompts: prompts/README.md
+      - Core prompts: prompts/core.md
+      - Systems prompts: prompts/systems.md
+      - Art and feel prompts: prompts/art-and-feel.md
+      - Shipping prompts: prompts/shipping.md
   - Skill index: SKILL_INDEX.md
   - Resources: RESOURCES.md
