@@ -1,53 +1,13 @@
 # Game Design Doc
-
-## One sentence
-
-A game where you ___ to ___ before ___.
-
-## Who plays it
-
-- Age range:
-- Device they will use:
-- What they already play:
-- Why they would pick this over that:
-
-## Core loop
-
-Action -> feedback -> reward -> next action.
-
-1. Player does:
-2. Game responds within:
-3. Player earns:
-4. Next thing they want:
-
-## Session shape
-
-- First 30 seconds:
-- Two minute session:
-- What brings them back tomorrow:
-
-## Pillars
-
-Three rules that decide every argument:
-
-1.
-2.
-3.
-
-## Not building
-
-Write down what you are deliberately not making. This list protects the
-schedule.
-
-- Not:
-- Not:
-- Not:
-
-## Success test
-
-What must be true for this to count as finished:
-
-- [ ] A stranger understands it in 10 seconds
-- [ ] It runs at a playable frame rate on a phone
-- [ ] Progress survives leaving and rejoining
-- [ ] It is published and playable by link
+## One-sentence pitch
+> A game where you ___ to ___ before ___.
+## Who is it for?
+Age, device (phone first!), session length target.
+## Core loop (30 seconds)
+Do thing → get reward → upgrade → do thing better. See [[Mechanics Index]].
+## Session loop (10 minutes)
+## Meta loop (come back tomorrow)
+## What it is NOT
+Cut list. Protects you from scope creep.
+## Links
+[[UI Reference Board]] · [[Asset Tracker]] · [[Monetization Tracker]] · [[Playtest Log]]
