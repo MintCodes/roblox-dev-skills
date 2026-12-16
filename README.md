@@ -43,6 +43,8 @@ invented stats.
 | The full technical manual | [`guide/`](guide/README.md) | 34 chapters, about 39,000 words |
 | Prompts to give an agent | [`prompts/`](prompts/README.md) | 48 specifications by job |
 | To check what stuck | [`course/quiz-bank.md`](course/quiz-bank.md) | 40 questions with answers |
+| To finish with a rubric | [`course/capstone.md`](course/capstone.md) | Final project, 50 points |
+| To run it for a child or class | [`course/for-parents-and-teachers.md`](course/for-parents-and-teachers.md) | Support without doing it for them |
 
 ## Zero to Hero course: 13 modules
 
@@ -160,7 +162,8 @@ and disambiguates the pairs that look alike.
 
 ```
 roblox-dev-skills/
-├── course/        Zero to Hero course: 13 modules, quiz bank, progress
+├── course/        Zero to Hero course: 13 modules, quiz, capstone,
+│                  parent and teacher guide
 ├── prompts/       48 prompt specifications by job
 ├── QUICKSTART.md  ten minutes to a working setup
 ├── guide/         the handbook: 34 chapters, foundations to shipping

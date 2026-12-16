@@ -46,6 +46,8 @@ nav:
       - "12 Scaling to Income": course/12-scaling-to-income.md
       - Quiz bank: course/quiz-bank.md
       - Progress tracker: course/progress.md
+      - Capstone: course/capstone.md
+      - For parents and teachers: course/for-parents-and-teachers.md
   - Foundations:
       - The Roblox platform model: guide/part-1-foundations/01-the-roblox-platform.md
       - Luau for AI assisted development: guide/part-1-foundations/02-luau.md
